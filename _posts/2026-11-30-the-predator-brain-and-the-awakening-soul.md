@@ -7,7 +7,7 @@ image: images/IMG_4096.jpeg
 category: psycho-spiritual
 ---
 
-*On Why We Must Outgrow Our Evolutionary Programming
+*On Why We Must Outgrow Our Evolutionary Programming*
 
 Look at the world right now, and it is hard to shake the feeling that we are trapped inside a runaway machine.
 
