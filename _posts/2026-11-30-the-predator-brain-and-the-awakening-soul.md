@@ -7,7 +7,9 @@ image: images/IMG_2695.png
 category: psycho-spiritual
 ---
 
-Look at the world right now and it is hard to shake the feeling that I'm in the back seat of a runaway car. Someone else has their foot on the accelerator. Mine is nowhere near the brake.
+##On Why We Must Outgrow Our Evolutionary Programming
+
+Look at the world right now, and it is hard to shake the feeling that we are trapped inside a runaway machine.
 
 We are witnessing destruction, resource hoarding, and the ruthless subjugation of the vulnerable, not as isolated tragedies, but as a synchronized system operating at a terrifying, planetary scale. Empires rise on extraction, technologies accelerate faster than our wisdom can govern them, and ecosystems collapse under the weight of infinite growth.
 
