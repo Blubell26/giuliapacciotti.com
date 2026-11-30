@@ -89,8 +89,8 @@ Every time a human being pauses before reacting in anger, refuses to profit from
 
 The predator’s brain got us here. It kept our ancestors alive through ice ages, famines, and predators, and we do not need to hate it for doing its job.
 
-But a booster rocket that lifts a spacecraft out of the atmosphere has to be jettisoned eventually, or its dead weight drags the ship back down to burn up on re-entry. Survival at all costs is our booster. It carried us to the edge of the stars and now it's pulling us back toward the fire.
+But a booster rocket that lifts a spacecraft out of the atmosphere has to be dropped eventually, or its dead weight drags the ship back down. Our survival instinct is that empty booster. It carried us to the stars, and now it is pulling us into the fire.
 
-The horror we feel when we look at the state of the world is not a sign that hope is lost. It feels more like a birth pang, a deeper awareness asking for the controls. The machine only runs on autopilot as long as we remain distracted, reactive and asleep.
+The horror we feel when we look at the state of the world is not a sign that hope is lost. It feels more like labor pains of a deeper awareness asking for the controls. The machine only runs on autopilot as long as we remain distracted, reactive and asleep.
 
 The blueprint for the new human is already written inside us. I suspect it s gonna show up the moment we notice we're sitting at the wheel.
