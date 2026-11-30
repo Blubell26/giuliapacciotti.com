@@ -5,7 +5,7 @@ description: Why humanity can't stop conquering and consuming, why we watch in s
 date: 2026-11-30
 image: images/IMG_2695.png
 category: psycho-spiritual
--
+---
 
 Look at the world right now and it is hard to shake the feeling that I'm in the back seat of a runaway car. Someone else has their foot on the accelerator. Mine is nowhere near the brake.
 
