@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The Predator brain and the Awakening Soul"
+title: "The Predator Brain and the Awakening Soul"
 description: Why humanity can't stop conquering and consuming, why we watch in silence, and how a different kind of human begins at the wheel.
 date: 2026-11-30
 image: images/IMG_4096.jpeg
@@ -71,7 +71,7 @@ Nearly a century later, Stanley Kubrick and Arthur C. Clarke translated Nietzsch
 
 The film’s opening sequence is a masterclass in evolutionary truth: a starving tribe of early hominids discovers that an animal bone can be used as a club to smash rivals and claim a watering hole. In a single, iconic match-cut, the ape throws the bone triumphantly into the sky, and it transforms into an orbiting nuclear weapons platform millions of years later. The message is unmistakable: all of human civilization, for all its dazzling rockets and satellites, is still just an extension of an ape swinging a bone.
 
-And how does Kubrick resolve the story? Not through a political treaty, and not through a smarter computer—in fact, the hyper-rational AI (HAL 9000) goes murderous because it inherits the paranoia of its human creators. The only escape from the cycle of the bone is a leap in consciousness: the birth of the Star Child, an embryonic new human floating above the Earth, gazing at the world with wide, unclouded eyes.
+And how does Kubrick resolve the story? Not through a political treaty, and not through a smarter computer—in fact, the hyper-rational AI (HAL 9000) turns murderous because it inherits the deceit and survival paranoia of its human creators. It is a warning we are living through right now: you cannot code your way out of an evolutionary trap. A tool built by a fearful mind will only automate that fear at a higher speed. The only escape from the cycle of the bone is a leap in consciousness: the birth of the Star Child, an embryonic new human floating above the Earth, gazing at the world with wide, unclouded eyes.
 
 ## The blueprint already exists
 
