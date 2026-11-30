@@ -3,7 +3,7 @@ layout: post
 title: "The Predator brain and the Awakening Soul"
 description: Why humanity can't stop conquering and consuming, why we watch in silence, and how a different kind of human begins at the wheel.
 date: 2026-11-30
-image: images/IMG_2695.png
+image: images/IMG_4096.png
 category: psycho-spiritual
 ---
 
