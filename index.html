@@ -299,11 +299,19 @@ footer { background:var(--dark); color:white; padding:4rem 4rem 2rem; display:gr
       </div>
     </div>  <!-- ← grid closes HERE, before the form -->
 
-    <form method="post" action="https://systeme.io/embedded/40878361/subscription" class="newsletter-form">
-      <input type="email" name="email" placeholder="your@email.com" required>
-      <input type="text" name="first_name" placeholder="First Name" required>
-      <button type="submit">Send me the guides</button>
-    </form>
+    <form method="post" action="https://systeme.io/embedded/40878361/subscription" class="newsletter-form" id="free-form">
+  <input type="email" name="email" placeholder="your@email.com" required>
+  <input type="text" name="first_name" placeholder="First Name" required>
+  <input type="text" name="website" id="free-website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;">
+  <button type="submit">Send me the guides</button>
+</form>
+<script>
+document.getElementById('free-form').addEventListener('submit', function (e) {
+  var hp = document.getElementById('free-website');
+  if (hp.value) { e.preventDefault(); return; }
+  hp.disabled = true;
+});
+</script>
 
   </div>
 </section>
