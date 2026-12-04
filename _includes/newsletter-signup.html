@@ -7,11 +7,12 @@
     </div>
   </div>
   <div class="newsletter-form">
-    <form method="post" action="https://systeme.io/embedded/42189254/subscription" class="newsletter-form-inner">
-      <input type="text" name="surname" placeholder="Your Name" required />
-      <input type="email" name="email" placeholder="Your Email" required />
-      <button type="submit" class="newsletter-submit">Submit</button>
-    </form>
+  <form method="post" action="https://systeme.io/embedded/42189254/subscription" class="newsletter-form-inner" id="newsletter-form">
+  <input type="text" name="surname" placeholder="Your Name" required />
+  <input type="email" name="email" placeholder="Your Email" required />
+  <input type="text" name="website" id="nl-website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;" />
+  <button type="submit" class="newsletter-submit">Submit</button>
+</form>
   </div>
 </div>
 
@@ -37,4 +38,11 @@
     localStorage.setItem('newsletterDismissedAt', Date.now().toString());
   });
 })();
+</script>
+<script>
+document.getElementById('newsletter-form').addEventListener('submit', function (e) {
+  var hp = document.getElementById('nl-website');
+  if (hp.value) { e.preventDefault(); return; }
+  hp.disabled = true;
+});
 </script>
