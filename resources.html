@@ -1,50 +1,392 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Guides | Keepers of the Wild Heart</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=DM+Sans:wght@300;400;500&display=swap">
-  <style>
-    body { font-family: 'DM Sans', sans-serif; color: #1a1208; background: #fff; line-height: 1.7; margin: 0; }
-    nav { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #e8e0d6; padding: 0 8%; display: flex; align-items: center; justify-content: space-between; height: 72px; }
-    .hero { background: url('/IMG_7225.jpeg') center center / cover no-repeat; height: 120px; display: flex; align-items: center; justify-content: center; position: relative; }
-    .hero::after { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,0.35); }
-    .hero-title { position: relative; z-index: 1; color: #fff; font-weight: 500; font-size: clamp(1.1rem, 3vw, 1.5rem); letter-spacing: 0.18em; text-transform: uppercase; }
-    .container { width: min(860px, 90%); margin: 0 auto; padding: 48px 0 64px; }
-    .guide { margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid #e8e0d6; }
-    .guide-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.5rem, 3.5vw, 2.2rem); margin-bottom: 16px; }
-    .toc { background: #faf7f3; border-left: 3px solid #e8956d; padding: 16px 22px; margin-bottom: 20px; }
-    .download-link { display: inline-flex.align-items: center; gap: 10px; background: #2d6b6b; color: #fff; text-decoration: none; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; padding: 11px 26px; border-radius: 2px; }
-  </style>
+<meta name="robots" content="noai, noimageai">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Guides | Keepers of the Wild Heart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="/IMG_7248.png">
+<link rel="apple-touch-icon" href="/IMG_7248.png">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'DM Sans', sans-serif; color: #1a1208; background: #fff; line-height: 1.7; }
+
+/* ─── NAV ─── */
+nav { position: sticky; top: 0; z-index: 100; background: #fff; border-bottom: 1px solid #e8e0d6; padding: 0 8%; display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.nav-logo img { width: 44px; height: 44px; object-fit: contain; }
+.nav-logo-text { font-family: 'DM Sans', sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #2d6b6b; line-height: 1.3; }
+
+/* ─── DESKTOP NAV LINKS + DROPDOWNS ─── */
+.nav-links { display: flex; align-items: center; list-style: none; gap: 0; flex: 1; justify-content: center; }
+.nav-links > li { position: relative; }
+.nav-links > li > a, .nav-links > li > button.nav-drop-btn { display: flex; align-items: center; gap: 4px; padding: 0 16px; height: 72px; font-family: 'DM Sans', sans-serif; font-size: 0.76rem; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: #1a1208; text-decoration: none; background: none; border: none; cursor: pointer; white-space: nowrap; transition: color 0.2s; border-bottom: 2px solid transparent; }
+.nav-links > li > a:hover, .nav-links > li > button.nav-drop-btn:hover { color: #2d6b6b; }
+.nav-links > li > a.active { color: #e8956d; border-bottom-color: #e8956d; }
+.drop-arrow { width: 10px; height: 10px; transition: transform 0.2s; color: #bbb; }
+.nav-links > li:hover .drop-arrow { transform: rotate(180deg); color: #2d6b6b; }
+
+/* dropdown panel */
+.drop-panel { position: absolute; top: 100%; left: 50%; transform: translateX(-50%) translateY(6px); background: #fff; border: 1px solid #e8e0d6; border-top: 2px solid #2d6b6b; box-shadow: 0 8px 28px rgba(0,0,0,0.10); min-width: 210px; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.18s, transform 0.18s; border-radius: 0 0 3px 3px; z-index: 200; }
+.nav-links > li:hover .drop-panel, .nav-links > li:focus-within .drop-panel { opacity: 1; visibility: visible; pointer-events: auto; transform: translateX(-50%) translateY(0); }
+.drop-panel ul { list-style: none; padding: 6px 0; }
+.drop-panel ul li a { display: block; padding: 11px 22px; font-family: 'DM Sans', sans-serif; font-size: 0.78rem; font-weight: 300; color: #3a3a2a; text-decoration: none; letter-spacing: 0.04em; border-bottom: 1px solid #f0ece6; transition: background 0.15s, color 0.15s; }
+.drop-panel ul li:last-child a { border-bottom: none; }
+.drop-panel ul li a:hover { background: #eaf3f3; color: #2d6b6b; }
+
+/* ─── SEARCH ─── */
+.nav-search-wrap { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.search-toggle { background: none; border: none; cursor: pointer; color: #1a1208; padding: 6px; display: flex; align-items: center; transition: color 0.2s; }
+.search-toggle:hover { color: #2d6b6b; }
+.search-form { display: flex; align-items: center; overflow: hidden; max-width: 0; opacity: 0; transition: max-width 0.35s ease, opacity 0.25s ease; }
+.search-form.open { max-width: 190px; opacity: 1; }
+.search-form input { width: 170px; padding: 6px 12px; border: 1px solid #e8e0d6; border-radius: 2px; font-family: 'DM Sans', sans-serif; font-size: 0.78rem; color: #1a1208; outline: none; background: #faf7f3; transition: border-color 0.2s; }
+.search-form input:focus { border-color: #2d6b6b; }
+.search-form input::placeholder { color: #bbb; }
+
+/* hamburger */
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; z-index: 401; position: relative; }
+.hamburger span { display: block; width: 24px; height: 2px; background: #1a1208; border-radius: 2px; transition: all 0.3s; }
+
+/* ─── RIGHT-SIDE DRAWER ─── */
+.drawer-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.25); z-index: 398; }
+.drawer-overlay.open { display: block; }
+.drawer { position: fixed; top: 0; right: 0; width: min(320px, 82vw); height: 100vh; background: #fff; z-index: 400; transform: translateX(100%); transition: transform 0.35s cubic-bezier(0.4,0,0.2,1); display: flex; flex-direction: column; overflow-y: auto; }
+.drawer.open { transform: translateX(0); }
+.drawer-close { align-self: flex-end; margin: 20px 20px 8px; background: #2d6b6b; border: none; cursor: pointer; width: 36px; height: 36px; border-radius: 2px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: #fff; font-size: 1.1rem; }
+.drawer-nav { list-style: none; padding: 8px 0 40px; flex: 1; }
+.drawer-nav li { border-bottom: 1px solid #e8e0d6; }
+.drawer-nav li:last-child { border-bottom: none; }
+
+/* top-level links */
+.drawer-nav > li > a, .drawer-nav > li > button.drawer-toggle { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 18px 28px; font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: #1a1208; text-decoration: none; background: none; border: none; cursor: pointer; text-align: left; transition: color 0.2s; }
+.drawer-nav > li > a:hover, .drawer-nav > li > button.drawer-toggle:hover { color: #2d6b6b; }
+.drawer-nav > li > a.active { color: #e8956d; }
+
+/* arrow icon */
+.drawer-arrow { width: 16px; height: 16px; flex-shrink: 0; transition: transform 0.25s; color: #999; }
+.drawer-toggle.expanded .drawer-arrow { transform: rotate(90deg); color: #2d6b6b; }
+
+/* sub-menu */
+.drawer-sub { list-style: none; max-height: 0; overflow: hidden; transition: max-height 0.3s ease; background: #faf7f3; }
+.drawer-sub.open { max-height: 400px; }
+.drawer-sub li a { display: block; padding: 12px 28px 12px 40px; font-family: 'DM Sans', sans-serif; font-size: 0.82rem; font-weight: 300; color: #4a4a3a; text-decoration: none; letter-spacing: 0.04em; border-bottom: 1px solid #ede8e0; transition: color 0.2s, background 0.2s; }
+.drawer-sub li:last-child a { border-bottom: none; }
+.drawer-sub li a:hover { color: #2d6b6b; background: #eaf3f3; }
+
+/* sub-label (category header) */
+.drawer-sub-label { display: block; padding: 10px 28px 4px 40px; font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; color: #e8956d; font-weight: 500; }
+
+/* ─── HERO ─── */
+.hero { position: relative; background: url('/IMG_7225.jpeg') center center / cover no-repeat; height: 120px; display: flex; align-items: center; justify-content: center; }
+.hero::after { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,0.35); }
+.hero-title { position: relative; z-index: 1; color: #fff; font-family: 'DM Sans', sans-serif; font-weight: 500; font-size: clamp(1.1rem, 3vw, 1.5rem); letter-spacing: 0.18em; text-transform: uppercase; text-align: center; }
+
+/* ─── MAIN CONTAINER ─── */
+.container { width: min(860px, 90%); margin: 0 auto; padding: 48px 0 64px; }
+
+/* ─── GUIDE CARD ─── */
+.guide { margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid #e8e0d6; }
+.guide:last-of-type { border-bottom: none; }
+.guide-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.5rem, 3.5vw, 2.2rem); font-weight: 400; line-height: 1.2; color: #1a1208; margin-bottom: 16px; }
+.toc { background: #faf7f3; border-left: 3px solid #e8956d; padding: 16px 22px; margin-bottom: 20px; border-radius: 0 4px 4px 0; }
+.toc-heading { font-family: 'DM Sans', sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #7a5520; margin-bottom: 10px; }
+.toc ol { list-style: none; counter-reset: toc-counter; padding: 0; }
+.toc ol li { counter-increment: toc-counter; display: flex; align-items: baseline; gap: 10px; padding: 3px 0; font-size: 0.9rem; color: #1a1208; line-height: 1.4; }
+.toc ol li::before { content: counter(toc-counter, decimal-leading-zero); font-family: 'Cormorant Garamond', serif; font-size: 0.78rem; color: #e8956d; flex-shrink: 0; min-width: 22px; }
+.download-link { display: inline-flex; align-items: center; gap: 10px; background: #2d6b6b; color: #fff; text-decoration: none; font-family: 'DM Sans', sans-serif; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; padding: 11px 26px; border-radius: 2px; transition: background 0.2s; }
+.download-link:hover { background: #e8956d; }
+.download-link svg { flex-shrink: 0; }
+
+/* ─── FOOTER ─── */
+footer { background: #1a1208; color: #e8e0d6; padding: 60px 8% 36px; }
+.footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px; padding-bottom: 48px; border-bottom: 1px solid rgba(232,224,214,0.15); }
+.footer-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 400; letter-spacing: 0.08em; color: #fff; margin-bottom: 14px; }
+.footer-tagline { font-size: 0.88rem; font-weight: 300; line-height: 1.7; color: #c8a882; max-width: 340px; }
+.footer-col-h { font-family: 'DM Sans', sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #e8956d; margin-bottom: 18px; }
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.footer-links a { color: #c8a882; text-decoration: none; font-size: 0.88rem; font-weight: 300; transition: color 0.2s; }
+.footer-links a:hover { color: #fff; }
+.footer-bottom { max-width: 1100px; margin: 0 auto; padding-top: 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.footer-copy { font-size: 0.78rem; font-weight: 300; color: rgba(232,224,214,0.5); }
+.footer-email-link { font-size: 0.78rem; color: rgba(232,224,214,0.5); text-decoration: none; transition: color 0.2s; }
+.footer-email-link:hover { color: #e8956d; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 860px) {
+  nav { padding: 0 6%; }
+  .nav-links { display: none; }
+  .nav-search-wrap { display: none; }
+  .hamburger { display: flex; }
+  .container { padding: 36px 0 52px; }
+  .footer-inner { grid-template-columns: 1fr; gap: 36px; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+</style>
 </head>
 <body>
-  <nav>
-    <a href="/">Keepers of the Wild Heart</a>
-    <a href="/resources">Free Resources</a>
-  </nav>
-  <section class="hero"><h1 class="hero-title">Download Free Guides</h1></section>
-  <main>
-    <div class="container">
-      <div class="guide">
-        <h3 class="guide-title">1. Conscious Unschooling</h3>
-        <p>A comprehensive guide on self-directed learning, navigating doubts, and unconditioning parental standards.</p>
-        <div class="toc"><p>Includes 8 key chapters on unschooling architecture, travel learning, and socialization.</p></div>
-        <a href="/pdfs/Conscious-unschooling.pdf" target="_blank" class="download-link">Download PDF</a>
+
+<!-- ─── NAV ─── -->
+<nav>
+  <a href="/" class="nav-logo">
+    <img src="/IMG_7248.png" alt="Keepers of the Wild Heart">
+    <span class="nav-logo-text">Keepers of<br>the Wild Heart</span>
+  </a>
+
+  <!-- desktop nav -->
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="/about/">About</a></li>
+
+    <!-- Blog dropdown -->
+    <li>
+      <button class="nav-drop-btn" aria-haspopup="true">
+        Blog
+        <svg class="drop-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="drop-panel">
+        <ul>
+          <li><a href="/blog">All Posts</a></li>
+          <li><a href="/blog/category/psycho-spiritual/">Psycho-Spiritual</a></li>
+          <li><a href="/blog/category/unschooling-parenting/">Unschooling &amp; Parenting</a></li>
+          <li><a href="/blog/category/health-sovereignty/">Health &amp; Sovereignty</a></li>
+          <li><a href="/blog/category/smart-income/">Smart Income</a></li>
+        </ul>
       </div>
-      <div class="guide">
-        <h3 class="guide-title">2. Sovereignty &amp; Consent — Vaccines, Mandates, Autonomy &amp; European Borders</h3>
-        <p>Expanded edition covering personal testimony, Italian health regulations, bodily autonomy, and a European policy map.</p>
-        <div class="toc"><p>Includes step-by-step protocols and country-by-country vaccine laws across Europe.</p></div>
-        <a href="/pdfs/Sovereignty_and_Consent.pdf" target="_blank" class="download-link">Download PDF</a>
+    </li>
+
+    <!-- Courses dropdown -->
+    <li>
+      <button class="nav-drop-btn" aria-haspopup="true">
+        Courses
+        <svg class="drop-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="drop-panel">
+        <ul>
+          <li><a href="http://blubell26.github.io/Keepers/" target="_blank">Keepers of the Wild Heart</a></li>
+          <li><a href="https://blubell26.github.io/Wildhearts/" target="_blank">Mastering the Inner Flame</a></li>
+        </ul>
       </div>
-      <div class="guide">
-        <h3 class="guide-title">3. Raising Grounded Children in an Ideological Age</h3>
-        <p>Explores physical embodiment, nature-based grounding, and navigating parental consent laws in European schools.</p>
-        <div class="toc"><p>Includes a practical protocol for parents protecting a child's inner world.</p></div>
-        <a href="/pdfs/Raising_Grounded_Children.pdf" target="_blank" class="download-link">Download PDF</a>
-      </div>
+    </li>
+
+    <li><a href="/resources" class="active">Free Resources</a></li>
+    <li><a href="mailto:hello@giuliapacciotti.com">Contact</a></li>
+  </ul>
+
+  <!-- search -->
+  <div class="nav-search-wrap">
+    <div class="search-form" id="searchForm">
+      <input type="search" placeholder="Search..." aria-label="Search">
     </div>
-  </main>
+    <button class="search-toggle" id="searchToggle" aria-label="Toggle search">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- hamburger (mobile only) -->
+  <button class="hamburger" aria-label="Menu" id="hamburgerBtn">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ─── DRAWER OVERLAY ─── -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+
+<!-- ─── RIGHT DRAWER ─── -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Navigation">
+  <button class="drawer-close" id="drawerClose" aria-label="Close menu">&#x2715;</button>
+  <ul class="drawer-nav">
+    <li><a href="/">Home</a></li>
+    <li><a href="/about/">About</a></li>
+
+    <!-- Blog with sub-categories -->
+    <li>
+      <button class="drawer-toggle" aria-expanded="false" id="blogToggle">
+        Blog
+        <svg class="drawer-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="9 18 15 12 9 6"/>
+        </svg>
+      </button>
+      <ul class="drawer-sub" id="blogSub">
+        <li><a href="/blog">All Posts</a></li>
+        <li><a href="/blog/category/psycho-spiritual/">Psycho-Spiritual</a></li>
+        <li><a href="/blog/category/unschooling-parenting/">Unschooling &amp; Parenting</a></li>
+        <li><a href="/blog/category/health-sovereignty/">Health &amp; Sovereignty</a></li>
+        <li><a href="/blog/category/smart-income/">Smart Income</a></li>
+      </ul>
+    </li>
+
+    <!-- Courses with sub-items -->
+    <li>
+      <button class="drawer-toggle" aria-expanded="false" id="coursesToggle">
+        Courses
+        <svg class="drawer-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="9 18 15 12 9 6"/>
+        </svg>
+      </button>
+      <ul class="drawer-sub" id="coursesSub">
+        <li><a href="http://blubell26.github.io/Keepers/" target="_blank">Keepers of the Wild Heart</a></li>
+        <li><a href="https://blubell26.github.io/Wildhearts/" target="_blank">Mastering the Inner Flame</a></li>
+      </ul>
+    </li>
+
+    <li><a href="/resources" class="active">Free Resources</a></li>
+    <li><a href="mailto:hello@giuliapacciotti.com">Contact</a></li>
+  </ul>
+```
+</div>
+
+<!-- ─── HERO ─── -->
+<section class="hero">
+  <h1 class="hero-title">Download Free Guides</h1>
+</section>
+
+<!-- ─── CONTENT ─── -->
+<main>
+  <div class="container">
+
+    <!-- GUIDE 1 -->
+    <div class="guide">
+      <h3 class="guide-title">1. Conscious Unschooling</h3>
+      <div class="toc">
+        <p class="toc-heading">What's inside</p>
+        <ol>
+          <li>What Unschooling Actually Is</li>
+          <li>The Fear Inventory</li>
+          <li>What They Learn When Nobody Forces Them</li>
+          <li>The Socialisation Question</li>
+          <li>Learning While Travelling</li>
+          <li>The Practical Architecture</li>
+          <li>Resources Worth Having</li>
+        </ol>
+      </div>
+      <a href="/pdfs/Conscious-unschooling.pdf" target="_blank" class="download-link">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M12 3v13M5 14l7 7 7-7"/>
+          <path d="M3 21h18"/>
+        </svg>
+        Download PDF
+      </a>
+    </div>
+
+    <!-- GUIDE 2 -->
+    <div class="guide">
+      <h3 class="guide-title">2. Sovereignty &amp; Consent — Vaccines, Mandates &amp; Autonomy</h3>
+      <div class="toc">
+        <p class="toc-heading">What's inside</p>
+        <ol>
+          <li>Part I: Italy Testimony — the Lorenzin decree, Article 32, and what I actually did at the USL</li>
+          <li>The Responsibility Paper — how to write it and what it does</li>
+          <li>What Happened Next — the police report, and how it ended</li>
+          <li>What They Can and Cannot Do To You — plus sports and clubs</li>
+          <li>If It Escalates, and a seven-step guide to showing up prepared</li>
+          <li>Part II: Consent, Coercion, and Who Carries the Bill</li>
+          <li>Part III: Crossing a Border Changes the Rules — a country-by-country map of Europe</li>
+        </ol>
+      </div>
+      <a href="/pdfs/Sovereignty-and-Consent.pdf" target="_blank" class="download-link">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M12 3v13M5 14l7 7 7-7"/>
+          <path d="M3 21h18"/>
+        </svg>
+        Download PDF
+      </a>
+    </div>
+
+  </div>
+</main>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <p class="footer-brand">Keepers of the Wild Heart</p>
+      <p class="footer-tagline">A space for wild, unconventional lives. KOWH offers a wealth of content ranging from psycho-spirituality to body healing and unschooling realities.</p>
+    </div>
+    <div>
+      <p class="footer-col-h">Explore</p>
+      <ul class="footer-links">
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/resources">Free Guides</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="https://www.facebook.com/share/g/1LDxpLZjEi/" target="_blank">Community</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-h">Find me</p>
+      <ul class="footer-links">
+        <li><a href="mailto:hello@giuliapacciotti.com">hello@giuliapacciotti.com</a></li>
+        <li><a href="https://www.facebook.com/share/1EuVqfmLh2/?mibextid=wwXIfr" target="_blank">Facebook</a></li>
+        <li><a href="https://www.instagram.com/blubell2609" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 Giulia Pacciotti. Keepers of the Wild Heart.</p>
+    <a href="mailto:hello@giuliapacciotti.com" class="footer-email-link">hello@giuliapacciotti.com</a>
+  </div>
+</footer>
+
+<script>
+const hamburgerBtn  = document.getElementById('hamburgerBtn');
+const drawer        = document.getElementById('drawer');
+const drawerClose   = document.getElementById('drawerClose');
+const drawerOverlay = document.getElementById('drawerOverlay');
+
+function openDrawer() {
+  drawer.classList.add('open');
+  drawerOverlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeDrawer() {
+  drawer.classList.remove('open');
+  drawerOverlay.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+hamburgerBtn.addEventListener('click', openDrawer);
+drawerClose.addEventListener('click', closeDrawer);
+drawerOverlay.addEventListener('click', closeDrawer);
+
+// expandable toggles
+function setupToggle(btnId, subId) {
+  const btn = document.getElementById(btnId);
+  const sub = document.getElementById(subId);
+  btn.addEventListener('click', function() {
+    const isOpen = sub.classList.contains('open');
+    // close all subs first
+    document.querySelectorAll('.drawer-sub').forEach(s => s.classList.remove('open'));
+    document.querySelectorAll('.drawer-toggle').forEach(b => {
+      b.classList.remove('expanded');
+      b.setAttribute('aria-expanded', 'false');
+    });
+    if (!isOpen) {
+      sub.classList.add('open');
+      btn.classList.add('expanded');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+}
+setupToggle('blogToggle', 'blogSub');
+setupToggle('coursesToggle', 'coursesSub');
+
+// close drawer on sub-link click
+document.querySelectorAll('.drawer-sub a, .drawer-nav > li > a').forEach(a => {
+  a.addEventListener('click', closeDrawer);
+});
+
+// search toggle
+const searchToggle = document.getElementById('searchToggle');
+const searchForm   = document.getElementById('searchForm');
+searchToggle.addEventListener('click', () => {
+  searchForm.classList.toggle('open');
+  if (searchForm.classList.contains('open')) searchForm.querySelector('input').focus();
+});
+</script>
 </body>
 </html>
