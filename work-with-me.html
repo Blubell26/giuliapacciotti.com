@@ -4,7 +4,8 @@ permalink: /work-with-me/
 ---
 <!DOCTYPE html>
 <html lang="en">
-  <!-- Google Analytics -->
+<head>
+<!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CR6FEG42E5"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -12,248 +13,123 @@ permalink: /work-with-me/
   gtag('js', new Date());
   gtag('config', 'G-CR6FEG42E5');
 </script>
-<head>
 <meta name="robots" content="noai, noimageai">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Work With Me | Giulia Pacciotti</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="/IMG_7227.jpeg">
 <link rel="apple-touch-icon" href="/IMG_7227.jpeg">
 <link rel="stylesheet" href="/assets/css/navigation.css">
 <link rel="stylesheet" href="/assets/css/newsletter.css">
 <style>
-:root{--peach:#e8956d;--peach-light:#f2b899;--peach-pale:#fdf3ec;--teal:#2d6b6b;--teal-pale:#eaf3f3;--dark:#1c1c1a;--mid:#4a4a46;--soft:#999990;--offwhite:#fafaf7;}
 *{margin:0;padding:0;box-sizing:border-box;}
-body{font-family:'DM Sans',sans-serif;background:#fff;color:var(--dark);padding-top:62px;}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:#f5f5f2;color:#1c1c1a;padding-top:62px;padding-bottom:120px;}
 
-/* ─── PAGE LAYOUT ─── */
-.work-wrap{max-width:1100px;margin:0 auto;padding:3rem 2rem 6rem;}
-.work-grid{display:grid;grid-template-columns:1.35fr 0.95fr;gap:4.5rem;align-items:start;}
+.page{max-width:640px;margin:0 auto;padding:0 1.25rem;}
+.hero{width:100%;display:block;border-radius:6px;margin:1.25rem 0 1.5rem;}
 
-/* ─── IMAGE PLACEHOLDER ─── */
-.work-hero-img{width:100%;max-width:540px;margin:0 auto 3rem;border-radius:2px;overflow:hidden;}
-.work-hero-img img{width:100%;height:auto;display:block;border-radius:2px;}
-.img-placeholder-box{width:100%;aspect-ratio:16/10;background:var(--offwhite);border:1.5px dashed var(--peach-light);border-radius:2px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;color:var(--soft);}
-.img-placeholder-box span{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--peach);margin-bottom:0.4rem;}
-.img-placeholder-box small{font-size:0.75rem;letter-spacing:0.08em;text-transform:uppercase;}
+h1{font-size:1.9rem;font-weight:600;line-height:1.25;margin-bottom:0.8rem;}
+.price{font-size:1.7rem;font-weight:600;margin-bottom:1.4rem;}
+h2{font-size:1.15rem;font-weight:600;margin-bottom:1rem;}
+p{font-size:1.05rem;line-height:1.75;margin-bottom:1.1rem;}
+hr{border:none;border-top:1px solid #d9d9d4;margin:2rem 0;}
 
-/* ─── TYPOGRAPHY & SECTIONS ─── */
-.sec-label{font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;font-weight:500;margin-bottom:0.8rem;display:block;color:var(--peach);}
-.sec-h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.75rem,3vw,2.35rem);font-weight:300;line-height:1.2;color:var(--dark);margin-bottom:1.1rem;margin-top:2.8rem;}
-.sec-h2:first-of-type{margin-top:0;}
-.sec-h2 em{font-style:italic;color:var(--peach);}
-.sec-rule{width:40px;height:2px;background:var(--peach);margin-bottom:1.8rem;}
-.work-body p{font-size:0.98rem;line-height:1.85;color:var(--mid);font-weight:300;margin-bottom:1.3rem;}
-.work-body p strong{color:var(--dark);font-weight:500;}
+ul{margin:0 0 1.2rem 1.3rem;}
+li{font-size:1.05rem;line-height:1.7;margin-bottom:0.7rem;}
+.faq-q{font-weight:600;margin-bottom:0.3rem;}
+a.link{color:#1c1c1a;text-decoration:underline;}
 
-/* ─── LISTS ─── */
-.work-list{list-style:none;margin:1.2rem 0 1.8rem;display:flex;flex-direction:column;gap:0.9rem;}
-.work-list li{font-size:0.95rem;line-height:1.75;color:var(--mid);display:flex;align-items:flex-start;gap:0.8rem;font-weight:300;}
-.work-list li::before{content:'✦';color:var(--peach);font-size:0.65rem;flex-shrink:0;margin-top:6px;}
-.work-list li strong{color:var(--dark);font-weight:500;}
-
-.work-list.not-for li::before{content:'—';color:var(--soft);font-size:0.85rem;margin-top:2px;}
-
-/* ─── CALLOUT & STEPS ─── */
-.work-pull{background:var(--peach-pale);border-left:3px solid var(--peach);padding:1.8rem 2rem;margin:2rem 0;border-radius:0 2px 2px 0;}
-.work-pull p{margin-bottom:0;font-size:0.95rem;color:var(--dark);}
-
-.step-block{border-top:1px solid #ece8e2;padding:1.4rem 0;}
-.step-block:last-of-type{border-bottom:1px solid #ece8e2;margin-bottom:2rem;}
-.step-num{font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--peach);font-weight:500;display:block;margin-bottom:0.4rem;}
-.step-title{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--dark);font-weight:400;margin-bottom:0.5rem;}
-.step-quote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.15rem;color:var(--teal);line-height:1.55;margin:0.4rem 0;padding-left:1rem;border-left:2px solid var(--teal-pale);}
-
-/* ─── FAQ ─── */
-.faq-item{border-bottom:1px solid #ebebeb;padding:1.3rem 0;}
-.faq-q{font-family:'Cormorant Garamond',serif;font-size:1.28rem;font-weight:600;color:var(--dark);margin-bottom:0.5rem;}
-.faq-a{font-size:0.93rem;line-height:1.75;color:var(--mid);font-weight:300;margin-bottom:0 !important;}
-
-/* ─── STICKY ASIDE CARD ─── */
-.work-aside{background:var(--offwhite);border:1px solid #ebebeb;padding:2.4rem;border-radius:2px;position:sticky;top:84px;}
-.aside-badge{font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--teal);font-weight:500;display:block;margin-bottom:0.6rem;}
-.work-aside-title{font-family:'Cormorant Garamond',serif;font-size:1.65rem;color:var(--dark);line-height:1.2;margin-bottom:0.4rem;font-weight:400;}
-.aside-price{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--peach);font-weight:400;margin-bottom:1.2rem;}
-.work-aside p{font-size:0.88rem;line-height:1.75;color:var(--mid);font-weight:300;margin-bottom:1.3rem;}
-.aside-facts{list-style:none;margin-bottom:1.8rem;display:flex;flex-direction:column;gap:0.65rem;}
-.aside-facts li{font-size:0.86rem;color:var(--mid);display:flex;align-items:flex-start;gap:0.65rem;font-weight:300;line-height:1.5;}
-.aside-facts li::before{content:'✦';color:var(--peach);font-size:0.6rem;flex-shrink:0;margin-top:4px;}
-
-.btn-peach{background:var(--peach);color:white;padding:0.9rem 1.8rem;border-radius:2px;text-decoration:none;font-size:0.85rem;font-weight:500;letter-spacing:0.04em;border:1.5px solid var(--peach);transition:all 0.2s;display:block;text-align:center;}
-.btn-peach:hover{background:white;color:var(--peach);}
-
-.btn-teal-outline{background:transparent;color:var(--teal);padding:0.85rem 1.6rem;border-radius:2px;text-decoration:none;font-size:0.83rem;font-weight:500;letter-spacing:0.04em;border:1.5px solid var(--teal);transition:all 0.2s;display:block;text-align:center;margin-top:0.8rem;}
-.btn-teal-outline:hover{background:var(--teal);color:white;}
-
-.aside-divider{height:1px;background:#e6e2dc;margin:1.8rem 0;}
-.aside-extend-title{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--dark);margin-bottom:0.4rem;font-weight:400;}
-
-/* ─── RESPONSIVE ─── */
-@media(max-width:960px){
-  .work-grid{grid-template-columns:1fr;gap:3rem;}
-  .work-wrap{padding:2.5rem 1.5rem 4.5rem;}
-  .work-aside{position:static;}
-}
+/* sticky bar */
+.buy-bar{position:fixed;left:0.75rem;right:0.75rem;bottom:calc(0.75rem + env(safe-area-inset-bottom,0px));max-width:616px;margin:0 auto;background:#f5f5f2;border:1px solid #d9d9d4;border-radius:12px;padding:0.6rem 0.6rem 0.6rem 1.4rem;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 18px rgba(0,0,0,0.12);z-index:50;}
+.buy-bar .bar-price{font-size:1.1rem;font-weight:500;}
+.buy-bar a{background:#222;color:#fff;text-decoration:none;font-weight:600;font-size:1rem;padding:0.95rem 1.6rem;border-radius:10px;}
 </style>
 </head>
 <body>
 
 {% include header.html %}
 
-<!-- ─── HERO ─── -->
-<div style="position:relative;width:100%;height:100px;background:url('/IMG_7225.jpeg') center/cover no-repeat;">
-  <div style="position:absolute;inset:0;background:rgba(0,0,0,0.25);"></div>
-  <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
-    <h1 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:300;color:white;letter-spacing:0.12em;">Work With Me</h1>
-  </div>
+<div class="page">
+
+  <img class="hero" src="/IMG_4387.jpeg" alt="">
+
+  <h1>15-Day Direct Email Intensive</h1>
+  <div class="price">€240</div>
+  <hr style="margin-top:0;">
+
+  <p>Something isn't working, and you already know it isn't about another book, another framework, or better time management.</p>
+  <p>You have read the theory. You can spot the conditioning intellectually. You know the language of boundaries, sovereignty, and unhurried living. Yet when the real moment arrives, when a family member pushes back, when an institution demands compliance, when your child triggers every old wound you thought you outgrew, or when you stand at a crossroads in your work or relationship, the same reflex takes over.</p>
+  <p>You freeze. You over-explain. You swallow the truth to keep the peace. Or you erupt in frustration and retreat afterward, furious at yourself for handing your ground away again.</p>
+  <p>Nobody told you to look in your nervous system. Nobody told you that the block isn't in your head. It's in your throat when you try to hold a boundary without apologizing. It's in your chest when your survival brain smells conflict and rushes to appease the herd. It's in the places where decades of compliance got stored before you were old enough to question it.</p>
+  <p>That's where this work lives. Not above the neck. In the body and in the middle of your real life. And until someone meets you there in real time, nothing you build on top of it will hold.</p>
+
+  <hr>
+  <h2>What This Is</h2>
+  <p>Every morning for 15 days, you receive a personal email written specifically for you, built around what you shared in yesterday's reply and what I can see in your patterns that you cannot see yet.</p>
+  <p>I track where your survival mind activates, where your language shifts into justification, and where compliance hides inside "kindness." I write to the person underneath the conditioned reflex: the one whose throat has been holding words never spoken, whose nervous system learned early to trade truth for belonging, and whose daily choices are still being steered by inherited fear.</p>
+  <p>We work together daily for two weeks, catching the pattern in real time, holding steady through the discomfort, and building a different response on solid ground. The rhythm is daily because conditioning does not unwind from a single insight. It unwinds through repetition, through having a clear, unvarnished mirror beside you day after day until your own authority has somewhere to root.</p>
+
+  <hr>
+  <h2>What Actually Shifts</h2>
+  <p>By Day 15, this container is built to help you:</p>
+  <ul>
+    <li>Catch your survival mind in the act, in the exact moment it rationalizes a trap, softens a boundary, or rushes into preemptive obedience.</li>
+    <li>Hold your ground without exploding or retreating, at crossroads in relationships, family, and work.</li>
+    <li>Stop outsourcing your instincts, separating real physical truth from inherited conditioning and the fear of being judged by the herd.</li>
+    <li>Anchor your parenting in steady authority while untangling your own triggers as they surface.</li>
+    <li>Make the decision you have been circling for months, because a daily written container leaves nowhere to hide behind overthinking.</li>
+  </ul>
+  <p>Your shifts depend on your willingness to show up honestly. This is daily, grounded work with someone holding a clear mirror to your patterns.</p>
+
+  <hr>
+  <h2>How the 15 Days Are Structured</h2>
+  <p>Your first email arrives the morning after I receive your intake answers. Each day builds directly on the day before.</p>
+  <p>Some emails will ask you to write out what you have been avoiding naming. Some will ask you to sit with the physical sensation of holding a boundary instead of rushing to fix someone else's discomfort. Some will ask you to take one concrete action in your real life before you reply that evening.</p>
+  <p>Day 3 brings the Unlearning Audit: a structured written reflection that strips away what is no longer yours to carry, the obligations you are tolerating out of fear, the roles that expired years ago, and the places where you are still trading your aliveness for approval.</p>
+
+  <hr>
+  <h2>Who I Am</h2>
+  <p>I'm Giulia Pacciotti, founder of Keepers of the Wild Heart. Over the past 14 years, I walked away from the scripted path: eight winters living off-grid in a van, unschooling my son outside standardized institutions, and reclaiming bodily and parental sovereignty face-to-face with state bureaucracy.</p>
+  <p>None of what I share comes from textbooks or motivational formulas. It comes from lived reality. This 15-day email container is the closest, most direct way to work with me.</p>
+
+  <hr>
+  <h2>How It Works</h2>
+  <p>Click the button. Complete checkout. Answer two questions:</p>
+  <p>"What crossroads or pattern are you standing in right now, and how do you usually react when pressure hits?"</p>
+  <p>"What happens in your body when you think about holding your ground and disappointing someone?"</p>
+  <p>Your first email lands the morning after. You read it, you apply it, you reply with what came up. I respond within 24 hours. We do this for 15 days.</p>
+
+  <hr>
+  <h2>This Is For You If</h2>
+  <p>You already see through conventional scripts, yet still feel your body freeze, appease, or over-explain when real pressure hits. You are standing at a crossroads in your relationships, work, parenting, or autonomy. You prefer written depth over calls. You can commit to replying daily for two weeks, and you're willing to feel uncomfortable in the service of something finally shifting.</p>
+
+  <h2>This Is NOT For You If</h2>
+  <p>You want Zoom calls, instant messaging, or someone to tell you what to do so you don't have to take responsibility. You want abstract spiritual theory without changing how you act. Or you aren't willing to write honestly and show up daily.</p>
+
+  <hr>
+  <h2>FAQ</h2>
+  <p class="faq-q">Q: What if I miss a day?</p>
+  <p>The container moves forward on its 15-day timeline. Missed days are not extended or made up. The daily cadence is what keeps momentum alive and prevents avoidance.</p>
+  <p class="faq-q">Q: Do I need any special tools?</p>
+  <p>Just email. Nothing else.</p>
+  <p class="faq-q">Q: Can I extend past 15 days?</p>
+  <p>Yes. You can extend to the 30-day container for €420. <a class="link" href="#checkout-30">Begin the 30-Day Intensive →</a></p>
+  <p class="faq-q">Q: Is this only for parents?</p>
+  <p>No. The core work applies to any crossroads where you are reclaiming your ground from inherited conditioning.</p>
+
+  <hr>
+  <p>Prefer to start on your own first? <a class="link" href="https://blubell26.github.io/Keepers/">Start with The Re-Membering →</a></p>
+
 </div>
 
-<!-- ─── CONTENT ─── -->
-<div class="work-wrap">
-
-  <!-- ─── TOP IMAGE PLACEHOLDER ─── -->
-  <!-- Replace the placeholder div below with: <img src="/images/YOUR-IMAGE.jpg" alt="15-Day Direct Email Intensive"> -->
-  <div class="work-hero-img">
-  <img src="/IMG_4387.jpeg" alt="">
-  </div>
-
-  <div class="work-grid">
-
-    <!-- ─── MAIN EDITORIAL COLUMN ─── -->
-    <div class="work-body">
-      <p><strong>Something isn't working, and you already know it isn't about another book, another framework, or better time management.</strong></p>
-      <p>You have read the theory. You can spot the conditioning intellectually. You know the language of boundaries, sovereignty, and unhurried living. Yet when the real moment arrives—when a family member pushes back, when an institution demands compliance, when your child triggers every old wound you thought you outgrew, or when you stand at a crossroads in your work or relationship—the same reflex takes over.</p>
-      <p>You freeze. You over-explain. You swallow the truth to keep the peace. Or you erupt in frustration and retreat afterward, furious at yourself for handing your ground away again.</p>
-      <p>Nobody told you to look in your nervous system. Nobody told you that the block isn't in your head—it's in your throat when you try to hold a boundary without apologizing. It's in your chest when your survival brain smells conflict and rushes to appease the herd. It's in the places where decades of compliance got stored before you were old enough to question it.</p>
-      <p><strong>That is where this work lives. Not above the neck. In the body and in the middle of your real life.</strong> And until someone meets you there in real time, nothing you build on top of it will hold.</p>
-
-      <h2 class="sec-h2">What This <em>Is</em></h2>
-      <div class="sec-rule"></div>
-      <p>Every morning for 15 days, you receive a personal email written specifically for you—built around what you shared in yesterday's reply and what I can see in your patterns that you cannot see yet.</p>
-      <p>I track where your survival mind activates, where your language shifts into justification, and where compliance hides inside "kindness." I write to the person underneath the conditioned reflex—the one whose throat has been holding words never spoken, whose nervous system learned early to trade truth for belonging, and whose daily choices are still being steered by inherited fear.</p>
-      <p>We work together daily for two weeks—catching the pattern in real time as it happens, holding steady through the discomfort, and building a different response on solid ground. The rhythm is daily because conditioning does not unwind from a single insight. It unwinds through repetition—through having a clear, unvarnished mirror beside you day after day until your own authority has somewhere to root.</p>
-
-      <h2 class="sec-h2">What Actually <em>Shifts</em></h2>
-      <div class="sec-rule"></div>
-      <p>By Day 15, this container is built to help you:</p>
-      <ul class="work-list">
-        <li><strong>Catch your survival mind in the act</strong>—recognizing the exact moment it rationalizes a trap, softens a boundary, or rushes into preemptive obedience before you step back in.</li>
-        <li><strong>Hold your ground without exploding or retreating</strong>—navigating messy crossroads in relationships, family expectations, and work without collapsing into guilt, anger, or silence.</li>
-        <li><strong>Stop outsourcing your instincts</strong>—separating real physical truth from inherited conditioning, institutional pressure, and the fear of being judged by the herd.</li>
-        <li><strong>Anchor your parenting in steady authority</strong>—raising unhurried, self-directed children while untangling your own triggers as they surface day by day.</li>
-        <li><strong>Make the decision you have been circling for months</strong>—because a daily written container leaves nowhere to hide behind endless overthinking.</li>
-      </ul>
-      <p>Your shifts depend on your willingness to show up honestly. This is daily, grounded work with someone holding a clear mirror to your patterns.</p>
-
-      <h2 class="sec-h2">How the 15 Days Are <em>Structured</em></h2>
-      <div class="sec-rule"></div>
-      <p>Your first email arrives the morning after I receive your intake answers. Each day builds directly on the day before.</p>
-      <p>Some emails will ask you to write out what you have been avoiding naming. Some will ask you to sit with the physical sensation of holding a boundary instead of rushing to fix someone else's discomfort. Some will ask you to take one concrete action in your real life before you reply that evening.</p>
-      <div class="work-pull">
-        <p><strong>Day 3 brings the Unlearning Audit</strong>—a structured written reflection that strips away what is no longer yours to carry: the obligations you are tolerating out of fear, the roles that expired years ago, and the places where you are still trading your aliveness for approval.</p>
-      </div>
-      <p>The container runs on a 15-day timeline starting the morning after your intake arrives. The daily written rhythm is what pulls the work out of abstract theory and lands it in your nervous system.</p>
-
-      <h2 class="sec-h2">Who I <em>Am</em></h2>
-      <div class="sec-rule"></div>
-      <p>I'm Giulia Pacciotti, founder of <strong>Keepers of the Wild Heart</strong>. Over the past 14 years, I walked away from the scripted path—spending eight winters living off-grid in a van, unschooling my son outside standardized institutions, and reclaiming bodily and parental sovereignty face-to-face with state bureaucracy.</p>
-      <p>None of what I share comes from textbooks or motivational formulas. It comes from lived reality—from learning how the survival brain operates under pressure, how institutional conditioning hijacks human instinct, and what it actually takes to stand on your own ground without drama. This 15-day email container is the closest, most direct way to work with me.</p>
-
-      <h2 class="sec-h2">How It <em>Works</em></h2>
-      <div class="sec-rule"></div>
-
-      <div class="step-block">
-        <span class="step-num">Step 01</span>
-        <div class="step-title">Complete Checkout (€240)</div>
-        <p style="margin-bottom:0;">Reserve your 15-day container through the checkout link on this page.</p>
-      </div>
-
-      <div class="step-block">
-        <span class="step-num">Step 02</span>
-        <div class="step-title">Answer Two Intake Questions</div>
-        <p><p>At checkout, you answer two direct questions:</p></p>
-        <div class="step-quote">"What crossroads or pattern are you standing in right now, and how do you usually react when pressure hits?"</div>
-        <div class="step-quote">"What happens in your body when you think about holding your ground and disappointing someone?"</div>
-      </div>
-
-      <div class="step-block">
-        <span class="step-num">Step 03</span>
-        <div class="step-title">Begin the Next Morning</div>
-        <p style="margin-bottom:0;">Your first personal reflection lands the morning after your intake arrives. You read it, apply it in your real day, and reply with what came up. I respond within 24 hours. We keep this rhythm for 15 days.</p>
-      </div>
-
-      <h2 class="sec-h2">This Is For You <em>If</em></h2>
-      <div class="sec-rule"></div>
-      <ul class="work-list">
-        <li>You already see through conventional scripts, yet still feel your body freeze, appease, or over-explain when real pressure hits.</li>
-        <li>You are standing at a crossroads in your relationships, work, parenting, or autonomy and want a sharp, unsentimental mirror in real time.</li>
-        <li>You prefer written depth and quiet reflection over live calls—and you are ready to reply daily for two weeks.</li>
-        <li>You can commit to showing up honestly for 15 days and sitting with discomfort when your survival mind is called out.</li>
-      </ul>
-
-      <h2 class="sec-h2">This Is NOT For You <em>If</em></h2>
-      <div class="sec-rule"></div>
-      <ul class="work-list not-for">
-        <li>You want Zoom calls, instant back-and-forth messaging, or someone to tell you what to do so you don't have to take responsibility.</li>
-        <li>You want abstract spiritual theory without changing how you act in your real life.</li>
-        <li>You are not willing to write honestly or show up daily for the two weeks.</li>
-      </ul>
-
-      <h2 class="sec-h2">Frequently Asked <em>Questions</em></h2>
-      <div class="sec-rule"></div>
-
-      <div class="faq-item">
-        <div class="faq-q">What if I miss a day?</div>
-        <p class="faq-a">The container moves forward on its 15-day timeline. Missed days are not extended or made up—the daily cadence is what keeps momentum alive and prevents avoidance.</p>
-      </div>
-
-      <div class="faq-item">
-        <div class="faq-q">Do I need any special tools or apps?</div>
-        <p class="faq-a">Just email. Nothing else.</p>
-      </div>
-
-      <div class="faq-item">
-        <div class="faq-q">Can I extend past 15 days?</div>
-        <p class="faq-a">Yes. If you want to keep going once the first two weeks close, you can add a 15-Day Integration Round—or begin directly with the 30-day container.</p>
-      </div>
-
-      <div class="faq-item" style="border-bottom:none;">
-        <div class="faq-q">Is this only for parents?</div>
-        <p class="faq-a">No. While many people come to untangle unschooling, family boundaries, and raising grounded children, the core work applies to any crossroads where you are reclaiming your ground from inherited conditioning.</p>
-      </div>
-    </div>
-
-    <!-- ─── STICKY SIDEBAR CTA ─── -->
-    <aside class="work-aside">
-      <span class="aside-badge">Daily Written Guidance</span>
-      <h3 class="work-aside-title">15-Day Direct Email Intensive</h3>
-      <div class="aside-price">€240</div>
-      <p>Two weeks of daily, unfiltered written reflection via email—catching the survival reflex in your body and building a steadier response in real time.</p>
-      <ul class="aside-facts">
-        <li>15 consecutive days of 1:1 email exchanges</li>
-        <li>Personal response from Giulia within 24 hours</li>
-        <li>Includes the Day 3 Unlearning Audit</li>
-        <li>No Zoom calls, no apps, no scheduling</li>
-      </ul>
-      <!-- Replace #checkout-15 with your Systeme.io / Stripe checkout link -->
-      <a href="#checkout-15" class="btn-peach">Begin the 15-Day Intensive — €240 →</a>
-
-      <div class="aside-divider"></div>
-
-      <h4 class="aside-extend-title">Want More Time?</h4>
-      <p style="margin-bottom:1rem;"><strong>Extend from 15 days to 30 — €420.</strong> The first two weeks break the immediate reflex; the next two stabilize the new pattern under real-world pushback.</p>
-      <!-- Replace #checkout-30 with your Systeme.io / Stripe 30-day checkout link -->
-      <a href="#checkout-30" class="btn-teal-outline">Begin the 30-Day Intensive — €420 →</a>
-
-      <div class="aside-divider"></div>
-
-      <p style="font-size:0.82rem;margin-bottom:0;">Prefer to walk through this terrain on your own first? <a href="https://blubell26.github.io/Keepers/" style="color:var(--peach);text-decoration:none;border-bottom:1px solid var(--peach);">Start with <em>The Re-membering</em> →</a></p>
-    </aside>
-
-  </div>
+<!-- Sticky buy bar -->
+<div class="buy-bar">
+  <span class="bar-price">€240</span>
+  <!-- Replace #checkout-15 with your checkout link -->
+  <a href="#checkout-15">Purchase Now</a>
 </div>
 
 {% include support-button.html %}
