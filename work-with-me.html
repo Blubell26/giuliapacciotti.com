@@ -135,7 +135,14 @@ a.link{color:#1c1c1a;text-decoration:underline;}
   <script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){try{/^https?:$/.test(new URL(e.dataset.tallySrc,d.baseURI).protocol)&&(e.src=e.dataset.tallySrc)}catch(r){}}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
 </div>
 
+</div>
+
 <!-- Sticky buy bar -->
+<div class="buy-bar">
+  <span class="bar-price">€267</span>
+  <a href="#apply">Purchase Now</a>
+</div>
+
 <script>
 (function(){
   var bar = document.querySelector('.buy-bar');
@@ -145,7 +152,7 @@ a.link{color:#1c1c1a;text-decoration:underline;}
 
   function checkBar() {
     var rect = apply.getBoundingClientRect();
-    if (rect.top < window.innerHeight * 0.75) {
+    if (rect.top <= 160) {
       bar.classList.add('hidden');
     } else {
       bar.classList.remove('hidden');
@@ -164,6 +171,7 @@ a.link{color:#1c1c1a;text-decoration:underline;}
   checkBar();
 })();
 </script>
+
 
   
 
