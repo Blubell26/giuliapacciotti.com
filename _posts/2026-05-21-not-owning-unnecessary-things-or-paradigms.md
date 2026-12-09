@@ -6,7 +6,7 @@ category: Smart Income
 date: 2026-05-21
 image: images/IMG_8042.png
 thumb: images/IMG_8042.png
-category: income
+category: natural-healing
 ---
 
 *Why minimalism helped clear more than clutter.*
