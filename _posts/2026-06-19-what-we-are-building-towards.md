@@ -5,7 +5,7 @@ description: The world isn’t moving forward, and I think it’s because most o
 date: 2026-06-19
 image: images/IMG_8005.png
 thumb: images/IMG_8005.png
-category: income
+category: natural-healing
 ---
 *On the difference between enough and more, and the feelings we buy in between*
 
