@@ -5,7 +5,7 @@ description: We measure success by how much we get. But what if the whole defini
 date: 2026-01-03
 image: images/IMG_7910.png
 thumb: images/IMG_7910.png
-category: income
+category: natural-healing
 ---
 
 
