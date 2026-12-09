@@ -5,7 +5,7 @@ description: The best financial decision has nothing to do with earning more. It
 date: 2025-09-09
 image: images/IMG_7330.jpeg
 thumb: images/IMG_7330.jpeg
-category: income
+category: natural-healing
 ---
 
 
