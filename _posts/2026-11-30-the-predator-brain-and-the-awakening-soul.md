@@ -93,4 +93,4 @@ But a booster rocket that lifts a spacecraft out of the atmosphere has to be dro
 
 The horror we feel when we look at the state of the world is not a sign that hope is lost. It feels more like labor pains of a deeper awareness asking for the controls. The machine only runs on autopilot as long as we remain distracted, reactive and asleep.
 
-The blueprint for the new human is already written inside us. I suspect it s gonna show up the moment we notice we're sitting at the wheel.
+The blueprint for the new human is already written inside us. I suspect it’s going to show up the moment we notice we're sitting at the wheel.
