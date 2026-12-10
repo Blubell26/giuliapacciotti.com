@@ -15,7 +15,7 @@ A friend pointed out something recently that I found disarming: in a world where
 
 That observation points straight to what happens when we outsource our inner vision to a screen.
 
-It reminded me how in *Amusing Ourselves to Death* (1985), Neil Postman argued that television was reshaping how people think, pulling a culture away from sustained, reasoned engagement and toward fast, fragmented spectacle. Two decades before smartphones, he warned that a world of endless images trains us to glance at the world rather than enter it.
+It reminded me how, in *Amusing Ourselves to Death* (1985), Neil Postman argued that television was reshaping how people think, pulling a culture away from sustained, reasoned engagement and toward fast, fragmented spectacle. Two decades before smartphones, he warned that a world of endless images trains us to glance at the world rather than enter it.
 
 ## Static Object vs. Living Idea
 
