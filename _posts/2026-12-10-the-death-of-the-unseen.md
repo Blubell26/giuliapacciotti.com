@@ -80,6 +80,6 @@ In that unphotographed space, where no image is handed to you and no screen fini
 
 ## Going Deeper: The Re-membering
 
-Seeing how borrowed images drown out your own inner sight is only the first step. The real work happens in your bones and throat—unlearning a lifetime of trading what you know in your body for proof that you exist, approval, and what you were told to see. 
+Noticing how external images drown out your own inner sight is only the first step. The real work happens in your bones and throat—unlearning a lifetime of trading what you know in your body for proof that you exist, approval, and what you were told to see. 
 
-My upcoming four-week written and audio transmission, [**The Re-membering**](https://blubell26.github.io/Keepers/), takes both men and women through that work, moving through The Unlearning, The Repossession, The Rewiring, and The Rebuilding until the truth that got scattered comes back and you are standing on solid ground. It opens soon; leave your email and you will hear when it does.
+My upcoming four-week written and audio transmission, [**The Re-membering**](https://blubell26.github.io/Keepers/), takes both men and women deep into that work, moving through The Unlearning, The Repossession, The Rewiring, and The Rebuilding, gathering back what decades of survival  split apart, until you stop outsourcing your perception and start standing on your own ground. It opens soon; leave your email and you will hear when it does.
