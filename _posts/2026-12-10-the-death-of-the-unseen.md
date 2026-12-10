@@ -27,7 +27,6 @@ A photograph is static. It freezes a living, breathing slice of reality into an 
 When there is no photograph, when you meet a moment through memory, spoken language, a page of writing, or raw silence, the brain is forced into an entirely different metabolic state.
 
 Without an image, the mind has to work. It has to interpret. It has to reach into the dark, gather fragments of sensations and past experiences, and fill in the blanks.
-
 That internal work is where thought is born.
 
 When a word, a voice, or a half-remembered scene stirs something inside you without showing you a picture, your psyche generates an image of its own. And unlike a photograph on a screen, an inner image is alive, it breathes. It shifts shape over weeks and years. It has room to evolve and to evolve *you* alongside it.
@@ -55,37 +54,32 @@ Decades ago, philosopher Jean Baudrillard warned in *Simulacra and Simulation* t
 Ivan Illich saw the same danger from another angle in *Tools for Conviviality*: when industrial tools do too much of the work that human faculties were meant to perform, those faculties don't just rest, they atrophy.
 
 Look at what happens to a mind bombarded by thousands of images every single day.
-
 Every scroll feeds the brain visual answers before a single question has even formed. You no longer have to picture inside yourself a forest, a grief, a birth, a rebellion, or an unlived future: an algorithm has already rendered it for you in saturated color.
-
 And slowly, the muscle that generates inner vision weakens from disuse.
 
 In *Letters to a Young Poet*, Rainer Maria Rilke urged his reader to love the questions themselves, like locked rooms and books written in a very foreign tongue, rather than demanding immediate answers. True evolution requires that unlit room, that secret. 
 It requires standing at the edge of what cannot be seen yet and letting your own soul form the shape of what comes next.
 
 A human being who has forgotten how to picture what hasn't been shown to them yet arguably loses the capacity to imagine a life outside what someone else handed to them.
-
 Whoever supplies the pictures supplies the limits of what you believe is possible.
 
 ## Leaving the Gap Open
 
 
 You do not reclaim your inner vision by throwing your phone into the sea or pretending technology doesn't exist.
-
 You reclaim it by noticing the reflex in your hand, and choosing more often than not, not to obey it.
 
 Notice what happens in your body the next time you see something that makes you want to capture it. Feel the tiny contraction in your chest and fingers: the mind rushing to grab, freeze, and hold on.
 
-Put the camera down. Let your eyes take it in without an intermediary. Let the scene pass into your memory without a copy to lean on later.
+Put the camera down and let your eyes take it in without an intermediary. Let the scene pass into your memory without a copy to lean on later.
 
 At first, the mind protests. It feels like a loss, as if the moment will slip through your fingers if you don't trap it somewhere safe.
 
-Stay there anyway. Let the gap stay open.
-
-Because in that unphotographed space, where no image is handed to you and no screen finishes the sentence, your own consciousness wakes up, fills the silence, and begins to create again.
+Stay there.
+In that unphotographed space, where no image is handed to you and no screen finishes the sentence, your own consciousness wakes up, fills the silence, and begins to create again.
 
 ## Going Deeper: The Re-membering
 
-Noticing how external images and conditioning crowd out your inner signal is only the threshold. The real work happens in your nervous system: dismantling the lifelong reflex to trade direct bodily perception for external proof, approval, and what you've been told.
+Noticing how external images and conditioning crowd out your inner signal is only the threshold. The work happens in your nervous system: dismantling the lifelong reflex to trade direct bodily perception for external proof, approval, and what you've been told.
 
 My upcoming four-week written and audio transmission, [**The Re-membering**](https://blubell26.github.io/Keepers/), walks both men and women through that exact return, moving through The Unlearning, The Repossession, The Rewiring, and The Rebuilding so you can strip away narratives and illusions and come back to solid ground. It opens soon; you can join the waitlist directly on the page.
