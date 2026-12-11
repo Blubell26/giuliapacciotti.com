@@ -9,7 +9,7 @@ Children today are growing up inside a thick fog of screens, pre-chewed narrativ
 
 You cannot shield them by building a fragile bubble—and you cannot ground them if you are still running on survival reflexes yourself. Children anchor to what is physically real in the adults standing beside them.
 
-**Raising Grounded Children in an Ideological Age** is a direct, unsentimental guide for parents refusing to hand their children's inner life over to algorithms and cultural confusion.
+**Raising Grounded Children in an Ideological Age** is a direct, unsentimental guide for parents refusing to hand their children's inner life over to cultural confusion.
 
 ### What Is Inside This Guide
 * **Presence Over Screens:** Protecting a child's capacity for boredom, inner vision, and direct sensory contact with the physical world.
