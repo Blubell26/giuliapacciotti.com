@@ -20,5 +20,5 @@ When mandates and medicalized narratives tighten, clarity becomes essential—no
 <div class="guide-optin-box">
   <h3>Receive the Free PDF Guide</h3>
   <p>Enter your email below and I will send <strong>Sovereignty &amp; Consent</strong> straight to your inbox.</p>
-  <!-- PASTE YOUR SYSTEME.IO EMBED CODE FOR SOVEREIGNTY & CONSENT HERE -->
+  {% include guide-form.html %}
 </div>
