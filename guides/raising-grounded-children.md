@@ -20,5 +20,5 @@ You cannot shield them by building a fragile bubble—and you cannot ground them
 <div class="guide-optin-box">
   <h3>Receive the Free PDF Guide</h3>
   <p>Enter your email below and I will send <strong>Raising Grounded Children in an Ideological Age</strong> straight to your inbox.</p>
-  <!-- PASTE YOUR SYSTEME.IO EMBED CODE FOR RAISING GROUNDED CHILDREN HERE -->
+ {% include guide-form.html %}
 </div>
