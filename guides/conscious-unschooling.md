@@ -20,5 +20,5 @@ When you pull your child—or your own mind—out of that system, the hardest pa
 <div class="guide-optin-box">
   <h3>Receive the Free PDF Guide</h3>
   <p>Enter your email below and I will send <strong>Conscious Unschooling</strong> straight to your inbox.</p>
-  <!-- PASTE YOUR SYSTEME.IO EMBED CODE FOR CONSCIOUS UNSCHOOLING HERE -->
+ {% include guide-form.html %}
 </div>
