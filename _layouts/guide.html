@@ -38,16 +38,16 @@ body { font-family: 'DM Sans', sans-serif; color: #1a1208; background: #fff; lin
 .guide-content p { font-size: 0.98rem; font-weight: 300; line-height: 1.85; color: #3a3a35; margin-bottom: 1.3rem; }
 .guide-content p strong { font-weight: 500; color: #1a1208; }
 
-/* ─── AUTO-STYLED "WHAT'S INSIDE" CARD FOR MARKDOWN LISTS ─── */
-.guide-content h3 { font-family: 'DM Sans', sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #7a5520; background: #faf7f3; border-left: 3px solid #e8956d; padding: 20px 26px 8px; margin: 28px 0 0; border-radius: 0 4px 0 0; }
-.guide-content ul { list-style: none; counter-reset: toc-counter; background: #faf7f3; border-left: 3px solid #e8956d; padding: 6px 26px 22px; margin: 0 0 34px; border-radius: 0 0 4px 0; }
-.guide-content ul li { counter-increment: toc-counter; display: flex; align-items: baseline; gap: 12px; padding: 6px 0; font-size: 0.92rem; color: #1a1208; line-height: 1.5; font-weight: 300; }
-.guide-content ul li::before { content: counter(toc-counter, decimal-leading-zero); font-family: 'Cormorant Garamond', serif; font-size: 0.85rem; font-weight: 500; color: #e8956d; flex-shrink: 0; min-width: 22px; }
-.guide-content ul li strong { font-weight: 500; color: #1a1208; }
+/* ─── TABLE OF CONTENTS CARD ─── */
+.toc { background: #faf7f3; border-left: 3px solid #e8956d; padding: 22px 26px; margin: 28px 0 34px; border-radius: 0 4px 4px 0; }
+.toc-heading { font-family: 'DM Sans', sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #7a5520; margin-bottom: 12px; }
+.toc ol { list-style: none; counter-reset: toc-counter; padding: 0; }
+.toc ol li { counter-increment: toc-counter; display: flex; align-items: baseline; gap: 12px; padding: 5px 0; font-size: 0.92rem; color: #1a1208; line-height: 1.45; font-weight: 300; }
+.toc ol li::before { content: counter(toc-counter, decimal-leading-zero); font-family: 'Cormorant Garamond', serif; font-size: 0.85rem; font-weight: 500; color: #e8956d; flex-shrink: 0; min-width: 22px; }
 
 /* ─── OPT-IN BOX ─── */
 .guide-optin-box { background: #eaf3f3; border-top: 2px solid #2d6b6b; padding: 32px 28px; margin-top: 36px; border-radius: 0 0 3px 3px; }
-.guide-optin-box h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.65rem; font-weight: 400; letter-spacing: normal; text-transform: none; color: #1a1208; background: none; border: none; padding: 0; margin: 0 0 8px; }
+.guide-optin-box h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.65rem; font-weight: 400; color: #1a1208; margin-bottom: 8px; }
 .guide-optin-box p { font-size: 0.92rem; font-weight: 300; color: #3a3a35; margin-bottom: 18px; }
 
 /* ─── FOOTER ─── */
@@ -76,12 +76,12 @@ footer { background: #1a1208; color: #e8e0d6; padding: 60px 8% 36px; }
 {% include header.html %}
 
 <section class="hero">
-  <h1 class="hero-title">Free Field Guide</h1>
+  <h1 class="hero-title">Free Guide</h1>
 </section>
 
 <main>
   <div class="container">
-    <span class="guide-eyebrow">Stirring Echoes &middot; Free PDF Guide</span>
+    <span class="guide-eyebrow">Stirring Echoes &middot; PDF Guide</span>
     <h2 class="guide-title">{{ page.title }}</h2>
     <div class="guide-content">
       {{ content }}
