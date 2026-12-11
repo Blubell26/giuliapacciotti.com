@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CR6FEG42E5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CR6FEG42E5');
+</script>
+<head>
+<meta name="robots" content="noai, noimageai">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ page.title }} | Stirring Echoes</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="/IMG_3043.jpeg">
+<link rel="apple-touch-icon" href="/IMG_3043.jpeg">
+<link rel="stylesheet" href="/assets/css/navigation.css">
+<link rel="stylesheet" href="/assets/css/newsletter.css">
+<style>
+:root{--peach:#e8956d;--peach-light:#f2b899;--peach-pale:#fdf3ec;--teal:#2d6b6b;--teal-pale:#eaf3f3;--dark:#1c1c1a;--mid:#4a4a46;--soft:#999990;--offwhite:#fafaf7;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:#fff;color:var(--dark);padding-top:62px;}
+
+.guide-hero{position:relative;width:100%;padding:3.5rem 2rem;background:var(--offwhite);border-bottom:1px solid #ebebeb;text-align:center;}
+.guide-label{font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;font-weight:500;color:var(--teal);display:block;margin-bottom:0.9rem;}
+.guide-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(1.9rem,4vw,2.8rem);font-weight:300;line-height:1.2;color:var(--dark);max-width:760px;margin:0 auto 1rem;}
+.guide-rule{width:40px;height:2px;background:var(--peach);margin:0 auto;}
+
+.guide-wrap{max-width:720px;margin:0 auto;padding:3.5rem 2rem 5rem;}
+.guide-body p{font-size:1rem;line-height:1.85;color:var(--mid);font-weight:300;margin-bottom:1.3rem;}
+.guide-body p strong{color:var(--dark);font-weight:500;}
+.guide-body h3{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:400;color:var(--dark);margin:2.2rem 0 1rem;}
+.guide-body ul{list-style:none;margin-bottom:2rem;display:flex;flex-direction:column;gap:0.85rem;}
+.guide-body ul li{font-size:0.95rem;line-height:1.7;color:var(--mid);display:flex;align-items:flex-start;gap:0.75rem;font-weight:300;}
+.guide-body ul li::before{content:'✦';color:var(--peach);font-size:0.62rem;flex-shrink:0;margin-top:5px;}
+.guide-body ul li strong{color:var(--dark);font-weight:500;}
+
+.guide-optin-box{background:var(--offwhite);border:1px solid #e6e0d6;border-top:3px solid var(--teal);padding:2.5rem 2rem;margin-top:2.5rem;border-radius:2px;}
+.guide-optin-box h3{margin-top:0;font-size:1.65rem;color:var(--dark);}
+.guide-optin-box p{font-size:0.92rem;margin-bottom:1.5rem;}
+
+@media(max-width:960px){
+  .guide-wrap{padding:2.5rem 1.5rem 4rem;}
+  .guide-optin-box{padding:2rem 1.4rem;}
+}
+</style>
+</head>
+<body>
+
+{% include header.html %}
+
+<div class="guide-hero">
+  <span class="guide-label">Free Field Guide · Stirring Echoes</span>
+  <h1 class="guide-h1">{{ page.title }}</h1>
+  <div class="guide-rule"></div>
+</div>
+
+<div class="guide-wrap">
+  <div class="guide-body">
+    {{ content }}
+  </div>
+</div>
+
+{% include header-script.html %}
+{% include newsletter-signup.html %}
+</body>
+</html>
