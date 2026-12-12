@@ -1,4 +1,6 @@
 title: Giulia Pacciotti | Stirring Echoes
+description: "Stirring Echoes is a journey beyond collective and individual domestication. Essays, transmissions, and 1:1 work on inner sobriety, nervous system truth, and conscious unschooling."
+url: "https://giuliapacciotti.com"
 permalink: /blog/:title/
 markdown: kramdown
 plugins:
