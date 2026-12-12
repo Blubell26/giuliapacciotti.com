@@ -12,10 +12,10 @@ When you pull your child—or your own mind—out of that system, the hardest pa
 **Conscious Unschooling: What if Learning Looked Like Living?** is a free guide written from real, daily off-grid nomadic life.
 
 ### What Is Inside This Guide
-* **Deschooling the Parent First:** Recognizing where fear and control hijack trust in your child's natural drive to learn.
-* **Living as Curriculum:** How reading, math, craft, and deep inquiry emerge organically when life isn't chopped into artificial subjects.
+* **Deschooling the Parent First:** Dismantling the 3am panic around late reading (my son started at 8 and now reads philosophy across three languages) and learning to trust the quiet stretches where real cognitive digestion happens.
+* **Living as Curriculum:** How reading, math, writing, and deep inquiry emerge organically when life isn't chopped into artificial subjects.
 * **Holding Ground Without Breaking Spirit:** Offering real adult presence and clear boundaries without resorting to coercion or institutional imitation.
-* **Navigating Outside Pressure:** Practical grounding for handling family skepticism, legal questions, and cultural noise.
+* **Navigating Outside Pressure:** Holding calm unshakable boundaries with relatives, skeptics and cultural noise.
 
 <div class="guide-optin-box">
   <h3>Receive the Free PDF Guide</h3>
