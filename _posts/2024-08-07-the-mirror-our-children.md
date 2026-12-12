@@ -26,3 +26,10 @@ The reverse is also true, and this is the harder pill to swallow. When our view 
 This reframes parenting as something less like managing a smaller, less capable person, and more like a shared unfolding. Every time we soften a rigid belief about ourselves, or finally face something we’ve spent years avoiding, we’re not just changing our own life. We’re quietly changing the field our child is growing in.
 
 It’s not a tidy or comfortable idea. But it might be one of the more honest ways to think about why parenting feels so disproportionately hard, and why, for so many people, it becomes one of the most transformative seasons of their life.
+
+<div style="background:#fdf3ec;border-left:3px solid #e8956d;padding:24px 28px;margin:2.5rem 0;border-radius:0 3px 3px 0;">
+  <p style="font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;color:#e8956d;font-weight:500;margin-bottom:0.4rem;">Free PDF Guide</p>
+  <p style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;color:#1c1c1a;font-weight:400;line-height:1.25;margin-bottom:0.6rem;">Conscious Unschooling: What if Learning Looked Like Living?</p>
+  <p style="font-size:0.9rem;line-height:1.75;color:#4a4a46;font-weight:300;margin-bottom:1rem;">A 15-page guide on dismantling the 3am parent doubts, trusting your child, and raising self-directed humans outside institutional rails.</p>
+  <a href="/guides/conscious-unschooling/" style="font-size:0.76rem;letter-spacing:0.12em;text-transform:uppercase;color:#2d6b6b;text-decoration:none;font-weight:500;border-bottom:1px solid #2d6b6b;padding-bottom:2px;">Get the free guide &rarr;</a>
+</div>
