@@ -120,6 +120,14 @@ body{font-family:'DM Sans',sans-serif;background:#fff;color:var(--dark);padding-
 }
 </style>
 </head>
+  <script>
+  window.addEventListener('load', function() {
+    document.querySelectorAll("link[rel*='icon']").forEach(function(el) {
+      el.href = '/IMG_7248.png';
+    });
+  });
+</script>
+
 <body>
 
 {% include header.html %}
