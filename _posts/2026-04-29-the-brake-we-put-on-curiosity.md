@@ -41,3 +41,10 @@ Take the scaffolding away and you don’t get a child who stops learning. You ge
 I don’t think most parents are choosing coercion because they believe in it philosophically. I think most of us are just afraid of what happens if we let go of the brake. It feels irresponsible, somehow, to trust that a child’s own interest could be enough. It feels like negligence dressed up as philosophy.
 
 But I keep coming back to the book in French, the one nobody assigned, the one that had no test at the end of it and no deadline and no one checking whether he understood it correctly. He read it anyway. He’s still reading things like it. I wish we let the brake off a bit more, all of us, and found out what our children are actually capable of following on their own, before we spend years teaching them not to trust the thing that would have taken them there.
+
+<div style="background:#fdf3ec;border-left:3px solid #e8956d;padding:24px 28px;margin:2.5rem 0;border-radius:0 3px 3px 0;">
+  <p style="font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;color:#e8956d;font-weight:500;margin-bottom:0.4rem;">Free PDF Guide</p>
+  <p style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;color:#1c1c1a;font-weight:400;line-height:1.25;margin-bottom:0.6rem;">Conscious Unschooling: What if Learning Looked Like Living?</p>
+  <p style="font-size:0.9rem;line-height:1.75;color:#4a4a46;font-weight:300;margin-bottom:1rem;">A 15-page guide on dismantling the 3am parent doubts, trusting your child, and raising self-directed humans outside institutional rails.</p>
+  <a href="/guides/conscious-unschooling/" style="font-size:0.76rem;letter-spacing:0.12em;text-transform:uppercase;color:#2d6b6b;text-decoration:none;font-weight:500;border-bottom:1px solid #2d6b6b;padding-bottom:2px;">Get the free guide &rarr;</a>
+</div>
