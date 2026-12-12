@@ -41,7 +41,7 @@ Why is the impulse to pull out a phone and snap a picture so automatic, almost c
 
 Because the ancient survival brain does not know how to sit inside open, uncontained experience.
 
-Wired to scan for threat, secure resources, and reduce uncertainty, the mind treats beauty, awe, and vulnerability the exact same way it treats danger: it tries to control them. Clicking the shutter is a nervous-system reflex to freeze the moment, pin it down, and turn a living, raw and evolving encounter into something to carry in your pocket.
+Wired to scan for threat, secure resources, and reduce uncertainty, the mind treats beauty, awe, and vulnerability the exact same way it treats danger: it tries to control them. Clicking the shutter is a survival reflex to freeze the moment, pin it down, and turn a living, raw and evolving encounter into something to carry in your pocket.
 
 The reflex happens faster than thought. Something rises in front of you, might be grief, awe, beauty, rupture—and instead of letting it drop past your neck into your ribs and nervous system, you redirect it outward into a lens. You intercept the signal before the body ever gets to metabolize it. 
 What could have altered your inner architecture gets flattened into a file, archived as proof that you were there while the actual living of it slipped through your hands.
