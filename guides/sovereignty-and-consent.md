@@ -7,7 +7,7 @@ permalink: /guides/sovereignty-and-consent/
 
 Bodily autonomy is not a political debate. It is the line where an individual either owns their physical existence or surrenders final authority over their own body and children to external institutions.
 
-When mandates and medicalized narratives tighten, clarity becomes essential— concrete facts, legal reality, and unshakable inner sovereignty.
+When mandates and medicalized narratives tighten, clarity and concrete facts, legal reality, and unshakable inner sovereignty become essential.
 
 **Sovereignty & Consent: Vaccines, Mandates, and Bodily Autonomy** brings together lived testimony, primary legal research across Europe, and grounded inquiry into medical consent.
 
