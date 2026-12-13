@@ -3,7 +3,7 @@ layout: post
 title: "What Isn’t Spoken Gets Stored"
 description: What happens in a child’s body when reality is allowed to be named—and what happens when it is swallowed.
 date: 2026-12-13
-image: images/IMG_4561.jpeg
+image: 
 category: parenting-unschooling
 guide: grounded
 ---
