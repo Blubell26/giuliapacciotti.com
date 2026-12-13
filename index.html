@@ -149,18 +149,6 @@ section:last-child { border-bottom:none; }
 .work-desc { font-size:0.85rem; line-height:1.7; color:var(--mid); font-weight:300; }
 .work-cta { text-align:center; margin-top:3.5rem; }
 
-footer { background:var(--dark); color:white; padding:4rem 4rem 2rem; display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:4rem; }
-.footer-brand { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.2rem; color:var(--peach-light); margin-bottom:1rem; }
-.footer-tagline { font-size:0.85rem; color:rgba(255,255,255,0.35); line-height:1.7; font-weight:300; }
-.footer-col-h { font-size:0.65rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.35); margin-bottom:1.2rem; font-weight:500; }
-.footer-links { list-style:none; display:flex; flex-direction:column; gap:0.65rem; }
-.footer-links a { font-size:0.86rem; color:rgba(255,255,255,0.5); text-decoration:none; font-weight:300; transition:color 0.18s; }
-.footer-links a:hover { color:var(--peach-light); }
-.footer-bottom { background:var(--dark); border-top:1px solid rgba(255,255,255,0.06); padding:1.5rem 4rem; display:flex; justify-content:space-between; align-items:center; }
-.footer-copy { font-size:0.76rem; color:rgba(255,255,255,0.2); }
-.footer-email-link { font-size:0.76rem; color:rgba(255,255,255,0.3); text-decoration:none; transition:color 0.18s; }
-.footer-email-link:hover { color:var(--peach-light); }
-
 @keyframes fadeUp { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } }
 .hero-text > * { opacity:0; animation:fadeUp 0.7s ease forwards; }
 .hero-eyebrow { animation-delay:0.05s; }
@@ -201,8 +189,6 @@ footer { background:var(--dark); color:white; padding:4rem 4rem 2rem; display:gr
   #free .newsletter-inner > div { grid-template-columns:1fr !important; max-width:420px !important; }
  section { padding:3.5rem 1.5rem; }
   .strip { padding:0.9rem 1.5rem; }
-  footer { grid-template-columns:1fr; padding:3rem 1.5rem 2rem; gap:2.5rem; }
-  .footer-bottom { padding:1.5rem; flex-direction:column; gap:0.5rem; text-align:center; }
 }
 </style>
 </head>
@@ -332,31 +318,9 @@ footer { background:var(--dark); color:white; padding:4rem 4rem 2rem; display:gr
     <div class="work-cta" style="margin-top:2.5rem;"> <p class="work-desc" style="margin-top:1.4em; padding-top:1em; border-top:1px solid rgba(0,0,0,0.12); font-size:0.92em; opacity:0.85;">Prefer to walk through this terrain on your own first? <a href="https://blubell26.github.io/Keepers/" style="color:inherit; text-decoration:underline;">Start with <em>The Re-membering</em> &rarr;</a></p>
     </div>
 </section>
-    <footer>
-      <div>
-        <p class="footer-brand"><img src="/IMG_7242.jpeg" alt="" style="height:54px;width:54px;object-fit:contain;vertical-align:middle;margin-right:0.6rem;border-radius:50%;">Stirring Echoes</p>
-        <p class="footer-tagline">A space for sovereign lives. Stirring Echoes gathers writing, courses and 1:1 work across depth psychology, somatic inquiry and unschooling realities</p>
-      </div>
-      <div>
-        <p class="footer-col-h">Programs</p>
-        <ul class="footer-links">
-          <li><a href="http://blubell26.github.io/Keepers/" target="_blank">The Re-Membering</a></li>
-          <li><a href="#free">Get Free Guides</a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="footer-col-h">Find me</p>
-        <ul class="footer-links">
-          <li><a href="#contact">Work with me</a></li>
-          <li><a href="https://www.facebook.com/share/1EuVqfmLh2/?mibextid=wwXIfr" target="_blank">Facebook</a></li>
-          <li><a href="https://www.instagram.com/blubell2609" target="_blank">Instagram</a></li>
-        </ul>
-      </div>
-    </footer>
-    <div class="footer-bottom">
-      <p class="footer-copy">© 2026 Giulia Pacciotti. Stirring Echoes</p>
-    </div>
-
+    
+{% include footer.html %}
+      
   </main>
 </div>
   <script>
