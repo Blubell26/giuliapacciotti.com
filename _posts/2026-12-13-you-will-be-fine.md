@@ -16,7 +16,7 @@ guide: grounded
 
 We live in a culture that is very good at moving on. We move on from the argument, from the funeral, from the thing that happened at school, and we tend to admire whoever does it fastest. So it is hardly surprising that we ask the same of our children, often before they have finished crying.
 
-Most of the time it looks like reassurance, efficiency or good parenting. You're fine. Don't make a scene. Toughen up. Stop worrying about things you can't control. The child wipes their face and goes back to whatever they were doing, the room relaxes, and we mistake the silence for resolution.
+Most of the time it looks like reassurance, efficiency or good parenting. You're fine. Don't make a scene. Toughen up. Stop worrying about things you can't control. The child wipes their face and goes back to whatever they were doing, the room relaxes, and we mistake the silence for some kind of resolution.
 
 Nothing has been resolved. It has simply gone underground.
 
