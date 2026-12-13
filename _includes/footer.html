@@ -1,0 +1,42 @@
+<style>
+.site-footer, .site-footer *, .footer-bottom, .footer-bottom * { margin:0; padding:0; box-sizing:border-box; }
+.site-footer { background:#1c1c1a; color:white; padding:4rem 4rem 2rem; display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:4rem; font-family:'DM Sans',sans-serif; }
+.site-footer .footer-brand { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.2rem; color:#f2b899; margin-bottom:1rem; }
+.site-footer .footer-brand img { height:54px; width:54px; object-fit:contain; vertical-align:middle; margin-right:0.6rem; border-radius:50%; }
+.site-footer .footer-tagline { font-size:0.85rem; color:rgba(255,255,255,0.35); line-height:1.7; font-weight:300; }
+.site-footer .footer-col-h { font-size:0.65rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.35); margin-bottom:1.2rem; font-weight:500; }
+.site-footer .footer-links { list-style:none; display:flex; flex-direction:column; gap:0.65rem; }
+.site-footer .footer-links a { font-size:0.86rem; color:rgba(255,255,255,0.5); text-decoration:none; font-weight:300; transition:color 0.18s; }
+.site-footer .footer-links a:hover { color:#f2b899; }
+.footer-bottom { background:#1c1c1a; border-top:1px solid rgba(255,255,255,0.06); padding:1.5rem 4rem; display:flex; justify-content:space-between; align-items:center; font-family:'DM Sans',sans-serif; }
+.footer-bottom .footer-copy { font-size:0.76rem; color:rgba(255,255,255,0.2); }
+@media (max-width:960px) {
+  .site-footer { grid-template-columns:1fr; padding:3rem 1.5rem 2rem; gap:2.5rem; }
+  .footer-bottom { padding:1.5rem; flex-direction:column; gap:0.5rem; text-align:center; }
+}
+</style>
+
+<footer class="site-footer">
+  <div>
+    <p class="footer-brand"><img src="/IMG_7242.jpeg" alt="">Stirring Echoes</p>
+    <p class="footer-tagline">A space for sovereign lives. Stirring Echoes gathers writing, courses and 1:1 work across depth psychology, somatic inquiry and unschooling realities</p>
+  </div>
+  <div>
+    <p class="footer-col-h">Programs</p>
+    <ul class="footer-links">
+      <li><a href="https://blubell26.github.io/Keepers/" target="_blank">The Re-Membering</a></li>
+      <li><a href="/#free">Get Free Guides</a></li>
+    </ul>
+  </div>
+  <div>
+    <p class="footer-col-h">Find me</p>
+    <ul class="footer-links">
+      <li><a href="/#contact">Work with me</a></li>
+      <li><a href="https://www.facebook.com/share/1EuVqfmLh2/?mibextid=wwXIfr" target="_blank">Facebook</a></li>
+      <li><a href="https://www.instagram.com/blubell2609" target="_blank">Instagram</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <p class="footer-copy">© {{ site.time | date: "%Y" }} Giulia Pacciotti. Stirring Echoes</p>
+</div>
