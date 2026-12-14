@@ -38,7 +38,7 @@ What makes Miller so uncomfortable to read is that the damage she points to can 
 
 ## Then We Call It Behaviour
 
-Years later, nobody calls it stored grief or unspoken terror, they call it behaviour. In childhood and early teenage years it surfaces first as sudden rage over a broken shoelace, stomachaches before school, then as compulsive pleasing, or a blank and unreachable numbness, or a deep unexplainable sorrow. In adulthood it becomes: over-explaining every boundary, freezing when conflict enters the room, apologising for taking up space, disappearing into screens and busyness whenever stillness threatens to bring the old feeling up.
+Years later, nobody calls it stored grief or unspoken terror, they call it behaviour. In childhood and early teenage years it surfaces first as sudden rage over a broken shoelace, stomachaches before school, then as compulsive pleasing, or a blank and unreachable numbness, or a deep unexplainable sorrow. In adulthood it becomes: over-explaining every boundary, freezing when conflict enters the room, apologising for taking up space, disappearing into all sort of distractions, compulsions and busyness whenever stillness threatens to bring the old feeling up.
 
 We spend *enormous* energy with children trying to manage the behaviour, correcting the tone, disciplining the outburst, medicating or meditating into compliance, without ever asking ourselves what their body was forced to swallow when it was still too small to hold it.
 
