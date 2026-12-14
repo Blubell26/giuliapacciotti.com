@@ -5,8 +5,8 @@ title: If You Can Handle Being Disliked
 description: I let many people set their own projections on me. I know the guilt, the confusion, the mental overload. On what changes when you stop needing everyone’s approval.
 date: 2026-01-18
 image: images/IMG_7710.jpeg
-thumb: images/IMG_7710.jpeg
 category: psycho-spiritual
+guide: work-with-me
 ---
 
 
