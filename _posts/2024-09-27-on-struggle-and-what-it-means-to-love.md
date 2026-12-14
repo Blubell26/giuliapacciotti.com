@@ -6,6 +6,7 @@ date: 2024-09-27
 image: IMG_7116.jpeg
 thumb: IMG_7116.jpeg
 category: psycho-spiritual
+guide: remembering
 ---
 
 # The Work of Struggle, the Work of Love
