@@ -6,6 +6,7 @@ date: 2026-02-15
 image: images/IMG_8009.jpeg
 thumb: images/IMG_8009.jpeg
 category: parenting-unschooling
+guide: unschooling
 ---
 
 *On what a rule can teach you and what only a choice can. On doing something well or doing something true to you*
