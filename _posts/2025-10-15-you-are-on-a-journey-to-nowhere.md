@@ -4,8 +4,8 @@ title: You Are on a Journey to Nowhere
 description: Heaven is nowhere. Put a space between the w and the h and you’ll see it differently. On the present moment and why we keep missing it.
 date: 2025-10-15
 image: images/IMG_7623.jpeg
-thumb: images/IMG_7623.jpeg
 category: psycho-spiritual
+guide: remembering 
 ---
 
 *On heaven, the present moment, and the only place anything real has ever happened.*
