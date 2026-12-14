@@ -14,7 +14,7 @@ We live in a culture that is very good at moving on. We move on from the argumen
 
 Our attempts to protect our kids from it can look like reassurance, efficiency or good parenting. You're fine. Nothing happened. Don't make a scene. Toughen up. Stop worrying about things you can't control. The child wipes their face and goes back to whatever they were doing, the room relaxes, and we mistake the restored peace for some kind of resolution.
 
-Nothing has been resolved, it has simply gone underground.
+Nothing has been resolved, it has simply gone underwater.
 
 ## The Unedited Child
 
