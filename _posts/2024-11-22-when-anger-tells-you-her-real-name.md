@@ -6,6 +6,7 @@ date: 2024-11-22
 image: IMG_7121.jpeg
 thumb: IMG_7121.jpeg
 category: psycho-spiritual
+guide: work-with-me
 ---
 
 *On sitting with what’s on the surface long enough to find what’s underneath.*
