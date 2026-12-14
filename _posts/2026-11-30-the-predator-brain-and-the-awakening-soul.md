@@ -5,7 +5,7 @@ description: Why humanity can't stop conquering and consuming, why we watch in s
 date: 2026-11-30
 image: images/IMG_4096.jpeg
 category: psycho-spiritual
-guide: grounded
+guide: work-with-me
 ---
 
 *Why We Must Outgrow Our Evolutionary Programming*
