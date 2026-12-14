@@ -4,8 +4,8 @@ title: The Story I Almost Believed About Money
 description: The post that almost got me. And what I found when I looked at why.
 date: 2026-03-07
 image: images/IMG_7849.jpeg
-thumb: images/IMG_7849.jpeg
 category: natural-healing
+guide: remembering 
 ---
 
 *On the seduction of a particular promise, and what it’s actually pointing to.*
