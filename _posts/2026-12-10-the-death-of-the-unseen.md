@@ -2,7 +2,7 @@
 layout: post
 title: The Death of the Unseen
 description: A photograph hands your mind a finished picture. What happens to inner vision when nothing is left for you to imagine, and why the unphotographed moment is the one that stays.
-date: 2026-12-10
+date: 2026-12-07
 image: images/IMG_4463.jpeg
 category: psycho-spiritual
 ---
