@@ -4,8 +4,8 @@ title: The Body in a Nourishment-Depleted World
 description: We were meant to get everything we need from the earth. But the earth has changed, and so have our lives. On why the gap between what the body needs and what it actually receives has quietly widened, and what to do about it.
 date: 2025-11-03
 image: images/IMG_7850.jpeg
-thumb: images/IMG_7850.jpeg
 category: natural-healing
+guide: sovereignty 
 ---
 
 
