@@ -6,6 +6,7 @@ date: 2025-01-05
 image: IMG_7151.png
 thumb: IMG_7151.png
 category: psycho-spiritual
+guide: work-with-me
 ---
 
 A line I wrote a few years ago that I keep returning to:
