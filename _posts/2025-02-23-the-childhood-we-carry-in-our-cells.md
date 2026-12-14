@@ -6,6 +6,7 @@ date: 2025-02-23
 image: images/IMG_7336.png
 thumb: images/IMG_7336.png
 category: parenting-unschooling
+guide: grounded
 ---
 
 *On what early life writes into the body, and how long it stays there.*
