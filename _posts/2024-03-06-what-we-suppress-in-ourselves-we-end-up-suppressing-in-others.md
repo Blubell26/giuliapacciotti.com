@@ -6,6 +6,7 @@ date: 2024-03-06
 image: images/IMG_7894.png
 thumb: images/IMG_7894.png
 category: psycho-spiritual
+guide: remembering
 ---
 
 I keep turning this over because it explains so much of what otherwise looks like pure hypocrisy. The strictest enforcer of a rule is so often the person who broke it hardest once, just quietly, before anyone was watching. The loudest voice against a behavior belongs, more often than not, to someone who used to do exactly that and built an entire identity on top of having stopped.
