@@ -5,6 +5,7 @@ description: Belonging is not something you return to and find intact. It is som
 date: 2026-09-15
 image: images/IMG_1194.jpeg
 category: psycho-spiritual
+guide: remembering 
 ---
 
 *On what was never going to be found by “going back” to something, and the difference between returning and arriving*
