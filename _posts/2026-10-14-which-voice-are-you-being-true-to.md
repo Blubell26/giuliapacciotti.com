@@ -5,6 +5,7 @@ description: "Just be yourself sounds like freedom, but few of us can tell our o
 date: 2026-10-14
 image: images/IMG_2245.jpeg
 category: psycho-spiritual 
+guide: remembering 
 ---
 
 
