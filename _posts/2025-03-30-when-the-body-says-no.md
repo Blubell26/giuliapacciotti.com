@@ -6,6 +6,7 @@ date: 2025-03-30
 image: images/IMG_7335.jpeg
 thumb: images/IMG_7335.jpeg
 category: natural-healing
+guide: work-with-me
 ---
 
 
