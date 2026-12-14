@@ -4,8 +4,8 @@ title: A Stubborn and Steady Refusal of the Default
 description: When I became a single mother the life expected of me was already laid out. On refusing the script and building something that actually feels good.
 date: 2026-05-15
 image: images/IMG_7947.jpeg
-thumb: images/IMG_7947.jpeg
 category: parenting-unschooling
+guide: unschooling
 ---
 
 *On the life that was expected, the one we built instead, and what it actually required.*
