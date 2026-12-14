@@ -5,6 +5,7 @@ description: Nobody stops us from injecting toxins into our own faces, so we cal
 date: 2026-09-21
 image: images/IMG_1419.jpeg
 category: psycho-spiritual
+guide: sovereignty 
 ---
 
 *On toxins, menus, and choices we did not design*
