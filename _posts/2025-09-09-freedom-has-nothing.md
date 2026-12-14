@@ -4,8 +4,8 @@ title: Freedom Has Nothing to Do With Your Bank Account
 description: The best financial decision has nothing to do with earning more. It has to do with deciding what enough means.How keeping your costs low unlocks more time, freedom, and real financial security than earning more ever could.
 date: 2025-09-09
 image: images/IMG_7330.jpeg
-thumb: images/IMG_7330.jpeg
 category: natural-healing
+guide: sovereignty 
 ---
 
 
