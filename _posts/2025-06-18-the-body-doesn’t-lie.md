@@ -6,6 +6,7 @@ date: 2025-06-18
 image: images/IMG_7337.jpeg
 thumb: images/IMG_7337.jpeg
 category: natural-healing
+guide: work-with-me
 ---
 
 *On what our symptoms are actually trying to say.*
