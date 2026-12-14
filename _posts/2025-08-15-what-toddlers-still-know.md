@@ -6,6 +6,7 @@ date: 2025-08-15
 image: IMG_7434.jpeg
 thumb: IMG_7434.jpeg
 category: parenting-unschooling
+guide: unschooling
 ---
 
 
