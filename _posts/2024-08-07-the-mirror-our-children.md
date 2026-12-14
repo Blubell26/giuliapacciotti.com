@@ -6,6 +6,7 @@ date: 2024-08-07
 image: IMG_6679.jpeg
 thumb: IMG_6679.jpeg
 category: parenting-unschooling
+guide: unschooling
 ---
 
 # The Mirror Our Children Hold Up to Us
