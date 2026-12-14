@@ -4,8 +4,8 @@ title: The Word They Use When You Stop Giving Yourself Away
 description: “On the accusation of selfishness, the body’s old response to it, and what it means to finally let it land and watch it fall.”
 date: 2025-11-21
 image: images/IMG_7799.png
-thumb: images/IMG_7799.png
 category: psycho-spiritual
+guide: work-with-me
 ---
 
 *On the accusation of selfishness, and what happens when you no longer collapse under it.*
