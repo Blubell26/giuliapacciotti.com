@@ -4,8 +4,8 @@ title: The Soul Is After the Feeling
 description: On the soul’s purpose, perfect love, and why we must experience every human feeling to become capable of it.
 date: 2025-07-09
 image: IMG_7478.jpeg
-thumb: IMG_7478.jpeg
 category: psycho-spiritual
+guide: remembering 
 ---
 
 *On why the soul came here, and what it is actually looking for.*
