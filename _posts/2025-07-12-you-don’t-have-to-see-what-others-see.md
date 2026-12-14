@@ -4,8 +4,8 @@ title: You Don't have to See what Other people see.
 description: On authenticity, Human Design, and the radical act of seeing the world through your own eyes.
 date: 2025-07-12
 image: IMG_7327.jpeg
-thumb: IMG_7327.jpeg
 category: psycho-spiritual
+guide: remembering 
 ---
 
 *On becoming an evolutionary rebel, not by fighting the world, but by finally looking at it through your own eyes.*
