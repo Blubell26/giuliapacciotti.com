@@ -4,8 +4,8 @@ title: What you Need has Already Been Given
 description: We’re told that money gives us choices. But what if the choices were always there, waiting not on our bank balance but on our willingness to trust? On purpose, desire, and what happens when you stop waiting for permission to live the life you’re already being called toward.​​​​​​​​​​​​​​​​
 date: 2025-03-19
 image: IMG_7150.png
-thumb: IMG_7150.png
-category: natural-healing
+category: psycho-spiritual
+guide: remembering 
 ---
 
 *On trust, desire, and why money was never the real question.*
