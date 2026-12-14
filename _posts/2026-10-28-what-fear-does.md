@@ -5,6 +5,7 @@ description: Seneca said we suffer more in imagination than in reality. Why we n
 date: 2026-10-28
 image: images/IMG_2695.png
 category: psycho-spiritual 
+guide: remembering
 ---
 
 <style>
