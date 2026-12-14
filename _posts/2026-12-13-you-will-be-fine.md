@@ -5,14 +5,14 @@ description: What happens in a child’s body when reality is allowed to be name
 date: 2026-12-13
 image: images/IMG_4583.jpeg
 category: parenting-unschooling
-guide: grounded
+guide: work-with-me
 ---
 
 * "You’ll be fine". What happens in a child’s body when their reality is allowed to be named, and what happens when it is swallowed.*
 
 We live in a culture that is very good at moving on. We move on from the argument, from the funeral, from the thing that happened at work, and we tend to admire whoever does it fastest. Grief is treated as a waste of time. So it is hardly surprising that we ask the same of our children, often before they have finished crying over something that upset them. Yet grief is one of the most important emotions we can feel, and it needs time.
 
-Our attempts to protect our kids from it, look like reassurance, efficiency or good parenting. You're fine. Nothing happened. Don't make a scene. Toughen up. Stop worrying about things you can't control. The child wipes their face and goes back to whatever they were doing, the room relaxes, and we mistake the silence for some kind of resolution.
+Our attempts to protect our kids from it can look like reassurance, efficiency or good parenting. You're fine. Nothing happened. Don't make a scene. Toughen up. Stop worrying about things you can't control. The child wipes their face and goes back to whatever they were doing, the room relaxes, and we mistake the silence for some kind of resolution.
 
 Nothing has been resolved, it has simply gone underground.
 
