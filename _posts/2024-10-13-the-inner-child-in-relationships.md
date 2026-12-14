@@ -6,6 +6,7 @@ date: 2024-10-13
 image: IMG_7117.jpeg
 thumb: IMG_7117.jpeg
 category: psycho-spiritual
+guide: work-with-me
 ---
 
 # The Inner Child at the Heart of Every Relationship
