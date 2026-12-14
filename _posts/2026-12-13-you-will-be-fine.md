@@ -49,7 +49,7 @@ Miller called a later book *The Body Never Lies*, and there is the trouble with 
 
 This is not an argument for indulging drama or marinating in endless emotional talk. Not my cup of tea. Children do not need an adult who collapses into their storm or turns every scraped knee or bad afternoon into a psychological autopsy or a "poor you" trap. They need something very rare: an adult whose own nervous system is sober enough to stand still while *any* truth is spoken.
 
-Presence without panic, listening without reaching for a moral lesson to give or an "I told you".
+Presence without panic, listening without reaching for a moral lesson to give or an "I told you so".
 
 A child does not need us to erase what is difficult. They need to know that reality, even when it is ugly, unfair, or frightening, is allowed to be named out loud without breaking the people who love them. They need solid ground before they can recreate it on their own.
 
