@@ -3,7 +3,7 @@ layout: post
 title: The Annihilation of the Feminine in an Ideological Age
 description: You do not destroy something by declaring war on it. You hollow out its name until it means everything, and therefore nothing at all. On womanhood, language, and becoming undeniably real.
 date: 2026-12-17
-image: 
+image: images/IMG_4345.jpeg
 category: psycho-spiritual
 ---
 
