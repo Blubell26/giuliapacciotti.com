@@ -5,6 +5,7 @@ description: You do not destroy something by declaring war on it. You hollow out
 date: 2026-12-17
 image: images/IMG_4345.jpeg
 category: psycho-spiritual
+guide: remembering 
 ---
 
 *How a culture loud with slogans about female empowerment erases what a woman actually is.*
