@@ -12,7 +12,8 @@ guide: remembering
 
 Contrary to common beliefs, you do not destroy something by declaring war on it. You destroy it by hollowing out its name until it means everything, and therefore nothing at all.
 
-We live in a culture that claims to celebrate the feminine while simultaneously dismantling everything that makes it what it is: its biological reality, its cyclical rhythm, and spiritual discernment. Today, womanhood is treated as an aesthetic, a costume, a subjective mood, stripped of its connection to blood, birth, cycles, and physical form.
+We live in a culture that claims loudly to celebrate the feminine while simultaneously dismantling everything that makes it what it is: its biological reality, its cyclical rhythm, and its spiritual discernment. 
+Today, womanhood is treated as an aesthetic, a costume, a subjective mood, stripped of its connection to blood, birth, cycles, and physical form.
 
 You cannot sever a culture from the feminine without severing people from their own bones, instincts, and capacity to bear reality.
 
@@ -24,7 +25,10 @@ When you strip a word of its anchor in physical reality, you strip the people wh
 
 Decades ago, philosopher Ivan Illich warned in *Gender* that modern industrial systems cannot tolerate the real, complementary polarity between men and women. Bureaucracies, markets, and technocracies require standardized, interchangeable units, preferring individuals detached from ancestral roots, bodily rhythms, and distinct domains of life.
 
-In a capitalist system that measures worth strictly by visible, material output, what women have always done and offered to the world often looks like doing nothing at all. Yet woman has always been the weaver of life, building the unseen foundations of human emotional, inner, and social life: the unquantifiable architecture that actually holds a culture together. Today, women have been stripped of the time and focus required for that essential work, pressured instead to behave like men, and chase external ambitions and false aspirations invented by a sick society. Women are now voluntarily and proudly choosing an illusionary fate, driven by hollowing purposes. And even feed that to other women through the shiny word "empowerment".
+In a capitalist system that measures worth strictly by visible, material output, what women have always done and offered to the world often looks like doing nothing at all. Yet **woman has always been the weaver of life**, building the unseen foundations of human emotional, inner, and social life: the unquantifiable yet fundamental architecture that actually holds a culture together. 
+Today, women have been stripped of the time and focus required for that essential work, pressured instead to behave like men, and chase external ambitions and false aspirations invented by a sick decaying society. 
+
+Women are now voluntarily and proudly choosing an illusionary fate, driven by hollowing purposes. And even feed that to other women through the shiny word "empowerment".
 
 Ideology is simply finishing the work industrial modernity started.
 
