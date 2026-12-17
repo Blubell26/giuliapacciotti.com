@@ -7,7 +7,7 @@ image: images/IMG_4345.jpeg
 category: psycho-spiritual
 ---
 
-*How a culture loud with slogans about female empowerment erases what a woman actually is, and how to come back to your own bones.*
+*How a culture loud with slogans about female empowerment erases what a woman actually is.*
 
 Contrary to common beliefs, you do not destroy something by declaring war on it. You destroy it by hollowing out its name until it means everything, and therefore nothing at all.
 
