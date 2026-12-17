@@ -12,7 +12,9 @@ guide: remembering
 
 Contrary to common beliefs, you do not destroy something by declaring war on it. You destroy it by hollowing out its name until it means everything, and therefore nothing at all.
 
-We live in a culture loud with slogans about female empowerment, yet committed to erasing the biological, psychological, and spiritual reality of what a woman actually is. Today, womanhood is treated as an aesthetic, a costume, a subjective mood, stripped of its connection to blood, birth, cycles, and physical form.
+We live in a culture that claims to celebrate the feminine while simultaneously dismantling everything that makes it what it is: its biological reality, its cyclical rhythm, and spiritual discernment. Today, womanhood is treated as an aesthetic, a costume, a subjective mood, stripped of its connection to blood, birth, cycles, and physical form.
+
+You cannot sever a culture from the feminine without severing people from their own bones, instincts, and capacity to bear reality.
 
 This is not liberation, it's the systematic annihilation of the feminine through abstraction.
 
