@@ -88,7 +88,7 @@ The moment a woman remembers who she is, in her bones, her blood, and her refusa
 
 Seeing how deeply culture distorts the feminine is only the first step. The harder work is dismantling the inherited conditioning inside your own nervous system: the lifelong reflex to trade truth for approval, override your body's rhythms, and hand your authority away to external voices.
 
-My upcoming course, *The Re-membering*, is a four-week written and audio transmission opening in January 2027, created to walk women (and men) through that exact process of deconditioning: stripping away institutional narratives and returning to solid, embodied ground.
+My upcoming course, *The Re-membering*](https://blubell26.github.io/Keepers),*, is a four-week written and audio transmission opening in January 2027, created to walk women (and men) through that exact process of deconditioning: stripping away institutional narratives and returning to solid, embodied ground.
 
 It opens soon; you can join the waitlist directly on the page.
 
