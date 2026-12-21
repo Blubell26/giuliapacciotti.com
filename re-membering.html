@@ -1,0 +1,483 @@
+---
+permalink: /re-membering/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stirring Echoes · The Re-membering</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      background: #0a0a0a;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: #f0ebe3;
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      overflow-x: hidden;
+    }
+
+    .hero {
+      position: relative;
+      width: 100%;
+      min-height: 70vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding-bottom: 72px;
+      overflow: hidden;
+      background: #0a0a0a;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 55%;
+      display: block;
+    }
+
+    .hero-veil {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(10,10,10,0.15) 0%,
+        rgba(10,10,10,0.1) 35%,
+        rgba(10,10,10,0.6) 65%,
+        rgba(10,10,10,0.96) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 0 28px;
+      width: 100%;
+      max-width: 520px;
+    }
+
+    .hero-eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #c9a96e;
+      margin-bottom: 20px;
+      opacity: 0;
+      animation: fadeUp 1.2s ease 0.3s forwards;
+    }
+
+    .hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(38px, 10vw, 64px);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: 0.03em;
+      color: #f0ebe3;
+      margin-bottom: 24px;
+      opacity: 0;
+      animation: fadeUp 1.2s ease 0.6s forwards;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: #e8956d;
+    }
+
+    .hero-sub {
+      font-size: 16px;
+      font-weight: 300;
+      color: rgba(240,235,227,0.85);
+      line-height: 1.8;
+      margin-bottom: 36px;
+      opacity: 0;
+      animation: fadeUp 1.2s ease 0.9s forwards;
+    }
+
+    .hero-cta {
+      opacity: 0;
+      animation: fadeUp 1.2s ease 1.1s forwards;
+    }
+
+    .btn {
+      display: inline-block;
+      font-family: 'Jost', sans-serif;
+      font-weight: 400;
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 16px 40px;
+      border-radius: 1px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: none;
+    }
+
+    .btn-primary {
+      background: #c4521a;
+      color: #f0ebe3;
+    }
+
+    .btn-primary:hover { background: #e8956d; }
+
+    .btn-ghost {
+      background: transparent;
+      color: #f0ebe3;
+      border: 1px solid rgba(240,235,227,0.25);
+    }
+
+    .btn-ghost:hover { border-color: rgba(240,235,227,0.6); }
+
+    .mid-img-wrap {
+      margin: 0 auto;
+      padding: 0 28px 40px;
+    }
+
+    .mid-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 2px;
+    }
+
+    .section {
+      background: #0a0a0a;
+      max-width: 580px;
+      margin: 0 auto;
+      padding: 80px 28px;
+    }
+
+    .section-center { text-align: center; }
+
+    .rule {
+      width: 1px;
+      height: 60px;
+      background: linear-gradient(to bottom, transparent, #c9a96e, transparent);
+      margin: 0 auto 60px;
+    }
+
+    .manifesto-line {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(24px, 6vw, 36px);
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.5;
+      color: #f0ebe3;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .manifesto-line.gold { color: #c9a96e; }
+
+    .body-text {
+      font-size: 17px;
+      font-weight: 300;
+      color: rgba(240,235,227,0.82);
+      line-height: 1.9;
+      text-align: center;
+    }
+
+    .body-text p + p { margin-top: 18px; }
+
+    .what-grid {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .what-item {
+      padding: 28px 0;
+      border-bottom: 1px solid rgba(240,235,227,0.1);
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .what-item:first-child { border-top: 1px solid rgba(240,235,227,0.1); }
+
+    .what-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 15px;
+      color: #c9a96e;
+      opacity: 0.6;
+      min-width: 24px;
+      padding-top: 2px;
+    }
+
+    .what-text {
+      font-size: 16px;
+      font-weight: 300;
+      color: rgba(240,235,227,0.82);
+      line-height: 1.8;
+    }
+
+    .what-text strong {
+      font-weight: 400;
+      color: #f0ebe3;
+      display: block;
+      margin-bottom: 4px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-style: italic;
+    }
+
+    .anti-block {
+      background: rgba(196,82,26,0.07);
+      border: 1px solid rgba(196,82,26,0.2);
+      border-radius: 2px;
+      padding: 40px 28px;
+      text-align: center;
+    }
+
+    .anti-label {
+      font-size: 12px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #c4521a;
+      margin-bottom: 20px;
+    }
+
+    .anti-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.4;
+      margin-bottom: 20px;
+      color: #f0ebe3;
+    }
+
+    .anti-body {
+      font-size: 16px;
+      font-weight: 300;
+      color: rgba(240,235,227,0.75);
+      line-height: 1.85;
+      margin-bottom: 8px;
+    }
+
+    .giulia-line {
+      width: 40px;
+      height: 1px;
+      background: #c9a96e;
+      opacity: 0.4;
+      margin: 0 auto 32px;
+    }
+
+    .giulia-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-style: italic;
+      font-weight: 400;
+      color: rgba(240,235,227,0.9);
+      line-height: 1.7;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .giulia-name {
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #c9a96e;
+      text-align: center;
+      opacity: 0.7;
+    }
+
+    .form-wrap {
+      max-width: 420px;
+      margin: 0 auto;
+    }
+
+    .form-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      font-style: italic;
+      font-weight: 400;
+      text-align: center;
+      color: #f0ebe3;
+      margin-bottom: 8px;
+    }
+
+    .form-sub {
+      font-size: 14px;
+      font-weight: 300;
+      color: rgba(240,235,227,0.55);
+      text-align: center;
+      letter-spacing: 0.06em;
+      margin-bottom: 32px;
+    }
+
+    .form-note {
+      font-size: 12px;
+      color: rgba(240,235,227,0.28);
+      text-align: center;
+      margin-top: 16px;
+      letter-spacing: 0.06em;
+    }
+
+    .newsletter-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .newsletter-form input[type="email"] {
+      width: 100%;
+      background: rgba(240,235,227,0.05);
+      border: 1px solid rgba(240,235,227,0.18);
+      border-radius: 1px;
+      padding: 16px 20px;
+      font-family: 'Jost', sans-serif;
+      font-size: 15px;
+      font-weight: 300;
+      color: #f0ebe3;
+      letter-spacing: 0.04em;
+      outline: none;
+      transition: border-color 0.3s ease, background 0.3s ease;
+    }
+
+    .newsletter-form input[type="email"]::placeholder {
+      color: rgba(240,235,227,0.3);
+    }
+
+    .newsletter-form input[type="email"]:focus {
+      border-color: rgba(201,169,110,0.5);
+      background: rgba(240,235,227,0.07);
+    }
+
+    .newsletter-form button[type="submit"] {
+      width: 100%;
+      background: #c4521a;
+      color: #f0ebe3;
+      border: none;
+      border-radius: 1px;
+      padding: 16px 40px;
+      font-family: 'Jost', sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .newsletter-form button[type="submit"]:hover {
+      background: #e8956d;
+    }
+
+    .site-footer {
+      background: #0a0a0a;
+      border-top: 1px solid rgba(240,235,227,0.08);
+      padding: 40px 28px;
+      text-align: center;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      color: rgba(240,235,227,0.25);
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+   <section class="hero">
+    <img src="/IMG_4094.jpeg" alt="The Re-membering" class="hero-img">
+    <div class="hero-veil"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">A coming forward</p>
+      <h1 class="hero-title">Stirring<br><em>Echoes</em><br>The Re-membering</h1>
+      <p class="hero-sub">In a time of increased reality distortion, mind-body detachment, false guru promises, and pervasive unconsciousness, this is a lived transmission, passed on to you the way it was actually walked, back to what you already know underneath everything you were taught to forget.</p>
+      <div class="hero-cta">
+        <a href="#notify" class="btn btn-primary">Notify me when it opens</a>
+      </div>
+  </section>
+
+   <div class="section section-center">
+    <div class="rule"></div>
+    <div class="body-text">
+      <p>Re-membering, in the oldest sense of the word: gathering the parts of you that got scattered along the way and setting them back where they belong.</p>
+      <p>This is four weeks of putting yourself back together.</p>
+    </div>
+   </div>
+     
+  <div class="mid-img-wrap">
+    <img src="/images/IMG_4108.jpeg" alt="The Re-membering" class="mid-img">
+  </div>
+</div>
+     
+  <div class="section">
+    <div class="what-grid">
+      <div class="what-item">
+        <span class="what-num">I</span>
+        <div class="what-text">
+          <strong>The Unlearning</strong>
+          Much of what feels like truth is conditioning, patterns picked up early to manage a world that is not the one you live in now. Week one is about telling the two apart: seeing which of your patterns are choices based on your truth, and which were survival strategies mistaken for identity.
+        </div>
+      </div>
+      <div class="what-item">
+        <span class="what-num">II</span>
+        <div class="what-text">
+          <strong>The Repossession</strong>
+          Telling the difference between a real desire and a borrowed one, a fear inherited or real, and starting to claim back what belongs to you. Week two is about learning to feel that difference, and reclaiming what got overwritten along the way.
+        </div>
+      </div>
+      <div class="what-item">
+        <span class="what-num">III</span>
+        <div class="what-text">
+          <strong>The Rewiring</strong>
+          Your nervous system learns a different way to operate, one that isn't running on old fear and old programming. This is where the ground starts to feel steadier under you.
+          <br><br>
+          Real long-term change rarely happens through willpower alone. Week three works with the body as much as the mind, so the old sense of threat can actually settle, and your inner guidance can shine through.
+        </div>
+      </div>
+      <div class="what-item">
+        <span class="what-num">IV</span>
+        <div class="what-text">
+          <strong>The Rebuilding</strong>
+          The parts of you that got split off through years of adapting are brought back into one working whole. Week four is about building a life, and a daily rhythm, from that whole place, instead of the old fragmented one.
+          <br><br>
+          From that now perceived ground, you start building again. Something that actually holds the shape of who you are.
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="section section-center">
+    <div class="giulia-line"></div>
+    <p class="giulia-quote">"I spent years looking for a course that showed how to actually find a way back to the soul. I never found it. So I built it."</p>
+    <p class="giulia-name">Giulia</p>
+  </div>
+
+  <div class="section section-center" id="notify">
+    <div class="form-wrap">
+      <p class="form-title">Be the first to know.</p>
+      <p class="form-sub">Opening soon. Leave your email and you will hear when it does.</p>
+
+ <script id="form-script-tag-26415522" src="https://missazalea.systeme.io/public/remote/page/47411768ee0a90d333626d24e889a57597b59d64.js"></script>
+
+    </div>
+  
+
+  <footer class="site-footer">
+    Stirring Echoes &nbsp;·&nbsp;
+  </footer>
+
+</body>
+</html>
