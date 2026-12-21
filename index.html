@@ -246,7 +246,7 @@ section:last-child { border-bottom:none; }
       </div>
       <div class="flip-grid">
 
-        <a href="http://blubell26.github.io/Keepers/" target="_blank" class="flip-wrap">
+        <a href="/re-membering/" class="flip-wrap">
           <div class="flip-inner">
             <div class="flip-front" style="background:url(images/IMG_4149.jpeg) center/cover no-repeat;">
               <span class="flip-front-tag">Waitlist Open</span>
@@ -300,11 +300,7 @@ allCards.forEach(card => {
   if (btn && href) {
     btn.addEventListener('click', function(e) {
       e.stopPropagation();
-      if (href.startsWith('mailto') || href.startsWith('http')) {
-        window.open(href, '_blank');
-      } else {
-        document.querySelector(href).scrollIntoView({behavior:'smooth'});
-      }
+      window.location.href = href;
     });
   }
 
